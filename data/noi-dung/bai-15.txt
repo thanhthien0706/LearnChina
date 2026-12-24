@@ -1,0 +1,176 @@
+# 15|你们公司有多少职员|Công ty của ông có bao nhiêu nhân viên|137–151
+@1
+== dialog|(一) 你家有几口人 (xem ảnh)|137–138
+麦克|你家有几口人？|Nǐ jiā yǒu jǐ kǒu rén?|Nhà bạn có mấy người?
+玛丽|我家有五口人，爸爸、妈妈、哥哥、姐姐和我。|Wǒ jiā yǒu wǔ kǒu rén, bàba、 māma、 gēge、 jiějie hé wǒ.|Nhà mình có năm người: bố, mẹ, anh trai, chị gái và mình.
+麦克|你有没有全家的照片？|Nǐ yǒu méiyǒu quán jiā de zhàopiàn?|Bạn có ảnh cả nhà không?
+玛丽|有一张。你看，这是我们全家的照片。你有哥哥姐姐吗？|Yǒu yì zhāng. Nǐ kàn, zhè shì wǒmen quán jiā de zhàopiàn. Nǐ yǒu gēge jiějie ma?|Có một tấm. Bạn xem, đây là ảnh cả nhà mình. Bạn có anh chị không?
+麦克|我没有哥哥，也没有姐姐，只有两个弟弟。|Wǒ méiyǒu gēge, yě méiyǒu jiějie, zhǐ yǒu liǎng ge dìdi.|Mình không có anh trai, cũng không có chị gái, chỉ có hai em trai.
+玛丽|你爸爸、妈妈做什么工作？|Nǐ bàba、 māma zuò shénme gōngzuò?|Bố mẹ bạn làm nghề gì?
+麦克|我妈妈是大夫，在医院工作，爸爸是一家公司的经理。|Wǒ māma shì dàifu, zài yīyuàn gōngzuò, bàba shì yì jiā gōngsī de jīnglǐ.|Mẹ mình là bác sĩ, làm việc ở bệnh viện, bố là giám đốc một công ty.
+玛丽|我妈妈在商店工作，爸爸是律师。|Wǒ māma zài shāngdiàn gōngzuò, bàba shì lǜshī.|Mẹ mình làm việc ở cửa hàng, bố là luật sư.
+== dialog|(二) 你们公司有多少职员|138–139
+王老师|你们是一家什么公司？|Nǐmen shì yì jiā shénme gōngsī?|Công ty các anh là công ty gì?
+关经理|是一家外贸公司。|Shì yì jiā wàimào gōngsī.|Là một công ty ngoại thương.
+王老师|是一家大公司吗？|Shì yì jiā dà gōngsī ma?|Là một công ty lớn phải không?
+关经理|不大，是一家比较小的公司。|Bú dà, shì yì jiā bǐjiào xiǎo de gōngsī.|Không lớn, là một công ty tương đối nhỏ.
+王老师|有多少职员？|Yǒu duōshao zhíyuán?|Có bao nhiêu nhân viên?
+关经理|大概有一百多个职员。|Dàgài yǒu yì bǎi duō ge zhíyuán.|Khoảng hơn một trăm nhân viên.
+王老师|都是中国职员吗？|Dōu shì Zhōngguó zhíyuán ma?|Đều là nhân viên người Trung Quốc à?
+关经理|不都是中国职员，也有外国职员。|Bù dōu shì Zhōngguó zhíyuán, yě yǒu wàiguó zhíyuán.|Không phải tất cả là người Trung Quốc, cũng có nhân viên nước ngoài.
+@2
+== vocab|Từ mới|139–140
+全|quán|形、副|toàn bộ, tất cả
+照片|zhàopiàn|名|ảnh
+看|kàn|动|nhìn, xem
+姐姐|jiějie|名|chị gái
+只|zhǐ|副|chỉ
+做|zuò|动|làm
+大夫|dàifu|名|bác sĩ
+医院|yīyuàn|名|bệnh viện
+公司|gōngsī|名|công ty
+商店|shāngdiàn|名|cửa hàng
+律师|lǜshī|名|luật sư
+外贸|wàimào|名|thương mại quốc tế
+小|xiǎo|形|nhỏ
+大概|dàgài|副|về, khoảng
+多|duō|数|hơn, lẻ (dùng sau chữ số)
+外国|wàiguó|名|nước ngoài
+== note|二 và 两; 一百多个; 不都是|140
+两 (liǎng): 2 + lượng từ → 两个, 两本, 两件, 两家; 2 + 千, 万 → 两千, 两万.
+二 (èr): đếm 一、二、三; 第二, 二月, 二楼; 2 + 十/百 → 二十, 二百.
+"多" sau số từ cho thấy con số lớn hơn số nêu ra: 一百多个.
+不都是: phủ định một phần; 都不是: phủ định toàn bộ. (3 người Nhật + 4 người Mỹ) → 他们不都是美国人。 (3 người Nhật + 4 người Trung) → 他们都不是美国人。
+== note|Câu chữ 有|141
+1. Sở hữu: A + 有 + B; phủ định: A + 没 + 有 + B; nghi vấn: A + 有没有 + B?
+你有自行车吗？— 有。 你有没有姐姐？— 没有。(我没有姐姐。)
+2. Tồn tại: 你家有几口人？— 我家有五口人。 你们公司有多少职员？— 大概有一百多职员。
+@3
+== note|Cách đọc số|141–142
+1–10, 11–20, 21…30, …99, 100. 100 × 10 = 一千 yìqiān; 1000 × 10 = 一万 yíwàn.
+108 一百零八 yìbǎi líng bā · 110 一百一(十) yìbǎi yī (shí) · 1018 一千零一十八 yìqiān líng yīshí bā · 1005 一千零五 yìqiān líng wǔ · 10000 一万 yíwàn · 10890 一万零八百九十 yíwàn líng bābǎi jiǔshí
+== note|几 và 多少|142
+Ước tính trong khoảng 1–10 dùng 几; hơn 10 hoặc không ước tính được dùng 多少.
+你吃几个？— 我吃一个。 你换多少？— 我换五百美元。
+== note|Số + lượng từ + danh từ|143
+一位/个老师 · 两本书 · 三辆自行车 · 四件毛衣 · 五口/个人 · 六张照片 · 七支笔 · 八把椅子 · 九个数码相机 · 十斤苹果
+== note|Trọng âm|144
+Đại từ nhân xưng làm định ngữ thường không nhấn, nhấn trung tâm ngữ: 这是我'爸爸。那是她'弟弟。
+Số lượng từ làm định ngữ: nhấn số từ (trừ 一), lượng từ đọc nhẹ: 我有'两个妹妹。我有'三个本子。
+"一" và lượng từ làm định ngữ không nhấn: 他有一个姐姐。
+== drill|BT1(1) Phân biệt âm, thanh điệu|144
+yīyuàn / yìyuàn / jīnglǐ / jīnglì
+lǜshī / lìshǐ / gōngsī / gōngshì
+== drill|BT1(2) Đọc liền nhiều âm tiết|144–145
+zhàoxiàngjī / jìsuànjī / shèxiàngjī / lùxiàngjī
+shōuyīnjī / diànshìjī / diànbīngxiāng / xǐyījī
+== drill|BT1(3) Đọc cụm từ|145
+有没有词典 / 有没有车 / 有没有哥哥 / 有没有朋友
+有汉语词典 / 有车 / 有哥哥 / 有朋友
+没有词典 / 没有车 / 没有哥哥 / 没有朋友
+在医院工作 / 在大学学习 / 在银行换钱 / 在食堂吃饭
+几口人 / 几个哥哥 / 几本词典 / 几张地图
+多少个人 / 多少张地图 / 多少辆车 / 多少本书
+两本书 / 三辆车 / 四把椅子 / 五张照片
+二十本书 / 三十多辆车 / 五十多把椅子 / 一百多张照片
+@4
+== vocab|Từ bổ sung|145
+画报|huàbào|名|báo ảnh
+世界|shìjiè|名|thế giới
+数码相机|shùmǎ xiàngjī|名|máy ảnh kỹ thuật số
+== ex|BT2 Bài tập thay thế|145–147
+(1) A：你有汉语词典吗？
+B：有。(我有汉语词典。)
+> 汉语书 · 中国地图 · 中文杂志 · 女/男朋友 · 汉英词典 · 中文画报
+(2) A：你有几本词典？
+B：两本。(我有两本词典。)
+> 个 数码相机 · 件 毛衣 · 支 笔 · 张 光盘 · 个 本子 · 本 杂志
+(3) A：你有没有中国地图？
+B：没有。(我没有中国地图。)
+> 数码相机 · 自行车 · 弟弟 · 妹妹 · 中文杂志 · 手机
+(4) A：你们班有多少(个)学生？
+B：我们班有十八个学生。
+> 十个女同学 · 八个男同学 · 二十张桌子 · 十九把椅子 · 十八本词典 · 五十四本汉语书
+(5) A：你爸爸在哪儿工作？
+B：我爸爸在公司工作。
+> 医院 · 大学 · 银行 · 邮局 · 书店 · 商店
+(6) A：你妈妈做什么工作？
+B：我妈妈是大夫。
+> 营业员 · 老师 · 律师 · 教授 · 经理 · 校长
+== ex|BT3 Đọc và viết các số bằng chữ Hán|147
+32 → ____
+45 → ____
+67 → ____
+99 → ____
+100 → ____
+166 → ____
+208 → ____
+423 → ____
+911 → ____
+1000 → ____
+1109 → ____
+6854 → ____
+7891 → ____
+9806 → ____
+10000 → ____
+== ex|BT4 Dùng chữ Hán điền số từ và lượng từ|147
+例：8 学生 → 八个学生
+(1) 2 ____ 箱子
+(2) 7 ____ 书
+(3) 4 ____ 照片
+(4) 3 ____ 毛衣
+(5) 1 ____ 自行车
+(6) 6 ____ 笔
+(7) 5 ____ 本子
+(8) 10 ____ 职员
+(9) 4 ____ 椅子
+(10) 2 ____ 啤酒
+== ex|BT5 Đặt câu hỏi theo mẫu|148–149
+例 — A：你家有几口人？ B：我家有六口人。 / A：你们班有多少(个)学生？ B：我们班有十八个学生。
+(1) A： ____ ？
+B：我有四本中文书。
+(2) A： ____ ？
+B：他有三个中国朋友。
+(3) A： ____ ？
+B：他家有四口人。
+(4) A： ____ ？
+B：这个公司有20多个职员。
+(5) A： ____ ？
+B：我有一本《英汉词典》。
+例 — A：你有没有《汉英词典》？ B：我没有《汉英词典》。
+(1) A： ____ ？
+B：我没有《英汉词典》。
+(2) A： ____ ？
+B：这个大学有八千多个留学生。
+(3) A： ____ ？
+B：他有中文杂志。
+(4) A： ____ ？
+B：我们班没有美国学生。
+(5) A： ____ ？
+B：她没有世界地图。
+@5
+== ex|BT6 Sắp xếp thành câu|149
+例：有 你 吗 汉语 词典 → 你有汉语词典吗？
+(1) 没有 · 他 · 哥哥 · 妹妹 · 和 → ____
+(2) 几个 · 有 · 你 · 中国朋友 → ____
+(3) 你们 · 有 · 学生 · 多少 · 班 → ____
+(4) 我 · 有 · 没 · 自行车 → ____
+(5) 你 · 有 · 没 · 中国地图 · 有 → ____
+== ex|BT7 Trả lời theo tình huống thực tế|149–150
+(1) 你家有几口人？ ____
+(2) 你爸爸在哪儿工作？你妈妈呢？ ____
+(3) 你有没有哥哥/姐姐/弟弟/妹妹？ ____
+(4) 他们在哪儿工作/学习？ ____
+(5) 你有词典吗？ ____
+(6) 你有什么词典？ ____
+(7) 你有几本词典？ ____
+(8) 你有没有中国朋友？ ____
+(9) 你们班有多少学生？ ____
+(10) 你们班有几个男同学？几个女同学？ ____
+== ex|BT8 Diễn đạt thành đoạn|150
+我叫山本。我家有四口人，爸爸、妈妈、姐姐和我。爸爸是一家医院的大夫，他每天工作都很忙。妈妈不工作，在家做家务。姐姐是一家银行的职员。工作也很忙。我是北京语言大学的留学生，我学习汉语。姐姐有一个男朋友，姐姐说她的男朋友很好，我很高兴。我还没有男朋友，但我有很多朋友，有日本朋友，也有外国朋友。
+== vocab|Từ bổ sung (đoạn văn)|150
+家务|jiāwù|名|việc nhà
+高兴|gāoxìng|形|hạnh phúc, vui
+== write|BT9 Tập viết|151
+只夫片外司全医院姐哥弟都理

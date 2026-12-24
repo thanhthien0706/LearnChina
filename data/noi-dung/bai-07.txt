@@ -1,0 +1,108 @@
+# 7|你吃什么|Bạn ăn gì|56–62
+@1
+== dialog|Bài khóa (ở phòng học và nhà ăn)|56–57
+麦克|中午你去哪儿吃饭？|Zhōngwǔ nǐ qù nǎr chī fàn?|Buổi trưa bạn đi đâu ăn cơm?
+玛丽|我去食堂。|Wǒ qù shítáng.|Tôi đi nhà ăn.
+麦克|你吃什么？|Nǐ chī shénme?|Bạn ăn gì?
+玛丽|我吃馒头。|Wǒ chī mántou.|Tôi ăn bánh bao chay.
+麦克|你要几个？|Nǐ yào jǐ ge?|Bạn muốn mấy cái?
+玛丽|一个。你吃吗？|Yí ge. Nǐ chī ma?|Một cái. Bạn có ăn không?
+麦克|不吃，我吃米饭。你喝什么？|Bù chī, wǒ chī mǐfàn. Nǐ hē shénme?|Không ăn, tôi ăn cơm. Bạn uống gì?
+玛丽|我要一碗鸡蛋汤。你喝吗？|Wǒ yào yì wǎn jīdàn tāng. Nǐ hē ma?|Tôi muốn một bát canh trứng. Bạn có uống không?
+麦克|不喝，我喝啤酒。|Bù hē, wǒ hē píjiǔ.|Không uống, tôi uống bia.
+玛丽|这些是什么？|Zhèxiē shì shénme?|Những cái này là gì?
+麦克|这是饺子，这是包子，那是面条。|Zhè shì jiǎozi, zhè shì bāozi, nà shì miàntiáo.|Đây là há cảo, đây là bánh bao, kia là mì sợi.
+== vocab|Từ mới|57–58
+中午|zhōngwǔ|名|buổi trưa
+吃|chī|动|ăn
+饭|fàn|名|cơm, bữa ăn
+食堂|shítáng|名|nhà ăn
+馒头|mántou|名|bánh bao chay
+米饭|mǐfàn|名|cơm
+米|mǐ|名|gạo
+要|yào|动|muốn, cần
+个|gè|量|cái (lượng từ)
+碗|wǎn|名|bát, cái bát
+鸡蛋|jīdàn|名|trứng
+鸡|jī|名|gà
+蛋|dàn|名|trứng
+汤|tāng|名|canh
+啤酒|píjiǔ|名|bia
+酒|jiǔ|名|rượu
+这些|zhèxiē||những... này
+些|xiē|量|vài, những
+一些|yìxiē||một số
+那些|nàxiē||những... kia
+饺子|jiǎozi|名|há cảo, bánh chẻo
+包子|bāozi|名|bánh bao
+面条|miàntiáor|名|mì sợi
+玛丽|Mǎlì|专名|Mary
+== note|Biến điệu của 一|58–59
+Thanh gốc của 一 là thanh 1; đọc riêng lẻ, đếm số hoặc đọc số hiệu thì giữ nguyên. Trước thanh 1, 2, 3 đọc thành thanh 4; trước thanh 4 đọc thành thanh 2: yìbān, yì yuán, yì běn, yí gè, yìshí, yì nián, yì diǎn, yí jiàn.
+@2
+== drill|BT1(1) Phân biệt âm, thanh điệu|59
+tóu / shǒu / bí / yǎn / kǒu
+jī / yā / niú / yáng / gǒu
+fàn / cài / guǒ / chá / nǎi
+ròu / dàn / táng / yān / jiǔ
+mántou / nánshòu / bāozi / páozi
+jīdàn / qīxiàn / shūbāo / shū bào
+dā chē / dà chē / nǎli / nàli
+== drill|BT1(2) Đọc liền nhiều âm tiết|59
+chī mántou / chī miànbāo / chī mǐfàn / chī jiǎozi / chī bāozi
+hē kāfēi / hē niúnǎi / hē píjiǔ / hē chá / hē suānnǎi
+== drill|BT1(3) Biến điệu của 一|59
+yì fēng / yì tiān / yì zhāng / yì shuāng
+yì céng / yì huí / yì jié / yì nián
+yì běn / yì bǐ / yì kǒu / yì diǎn
+yí ge / yí kè / yí jiàn / yí piàn
+== drill|BT1(4) Biến điệu của 不|59–60
+bù chī / bù hē / bù shuō / bù duō / bù suān
+bù lái / bù xíng / bù tóng / bù néng / bù tián
+bù mǎi / bù lěng / bù dǎ / bù hǎo / bù xiǎo
+bú mài / bú qù / bú pà / bú zuò / bú è
+== drill|BT1(5) Thanh nhẹ|60
+dāozi / chāzi / sháozi / kuàizi / jiǎnzi / qiánzi
+wūzi / zhuōzi / yǐzi / guìzi / xiāngzi / hézi
+== drill|BT1(6) Phối hợp thanh điệu|60
+fángjiān / míngtiān / niánqīng / guójiā
+míngnián / huídá / tóngxué / liúxué
+niúnǎi / píjiǔ / yóuyǒng / ménkǒu
+yóupiào / bú yào / cídài / xíguàn
+biéde / péngyou / juéde / máfan
+== drill|BT2 Nhận chữ và đọc|60
+吃馒头 / 吃包子 / 吃米饭 / 吃面条 / 吃饺子
+喝什么 / 喝汤 / 喝茶 / 喝啤酒 / 喝鸡蛋汤
+什么汤 / 什么书 / 什么人 / 什么酒 / 什么名字
+== ex|BT3 Trả lời câu hỏi|60
+(1) Nǐ qù nǎr chī fàn? ____
+(2) Nǐ chī shénme? ____
+(3) Nǐ chī jǐ ge mántou? ____
+(4) Nǐ hē shénme? ____
+(5) Nǐ hē shénme tāng? ____
+(6) Nǐ yào shénme píjiǔ? ____
+@3
+== ex|BT4 Hoàn thành hội thoại|60–61
+A: ____ ?
+B: Wǒ qù shítáng chī fàn.
+A: ____ ?
+B: Zhè shì mántou.
+A: ____ ?
+B: Nà shì bāozi.
+A: ____ ?
+B: Nàxiē shì jiǎozi.
+A: ____ ?
+B: Wǒ chī mántou.
+A: ____ ?
+B: Wǒ chī yí ge. Nǐ chī ma?
+A: ____ , wǒ chī ____ . Nǐ hē tāng ma?
+B: Hē. Wǒ yào yí ge jīdàntāng. Nǐ hē shénme?
+A: Wǒ bù hē ____ . Wǒ hē ____ .
+== ex|BT5 Nhìn tranh, hỏi và trả lời|61
+A：这是什么？
+B：这是 ____ 。
+> 筷子 kuàizi · 碗 wǎn · 书 shū · 词典 cídiǎn · 电脑 diànnǎo · 伞 sǎn · 汽车 qìchē · 电视 diànshì · 录音机 lùyīnjī · 手机 shǒujī
+== ex|BT6 Diễn đạt thành đoạn|62
+中午我去食堂吃饭。这是馒头，这是包子，那是面条，这些是饺子。我吃馒头，喝鸡蛋汤。麦克不吃馒头，不喝鸡蛋汤，他吃米饭，喝啤酒。
+== write|BT7 Tập viết|62
+个午子米头要吃饭些包面条喝酒

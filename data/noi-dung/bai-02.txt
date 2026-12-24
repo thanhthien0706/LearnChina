@@ -1,0 +1,91 @@
+# 2|汉语不太难|Tiếng Hán không khó lắm|13–18
+@1
+== dialog|Bài khóa|13
+A|你忙吗？|Nǐ máng ma?|Bạn có bận không?
+B|很忙。|Hěn máng.|Rất bận.
+A|汉语难吗？|Hànyǔ nán ma?|Tiếng Hán có khó không?
+B|不太难。|Bú tài nán.|Không khó lắm.
+== vocab|Từ mới|13–14
+忙|máng|形|bận
+吗|ma|助|trợ từ nghi vấn
+很|hěn|副|rất
+汉语|Hànyǔ|名|tiếng Hán, tiếng Hoa
+难|nán|形|khó
+太|tài|副|hơi, quá, lắm
+爸爸|bàba|名|bố, ba
+妈妈|māma|名|mẹ, má
+他|tā|代|anh ta, ông ấy
+她|tā|代|cô ta, bà ấy
+男|nán|形|nam giới, con trai
+哥哥|gēge|名|anh trai
+弟弟|dìdi|名|em trai
+妹妹|mèimei|名|em gái
+== note|Vận mẫu an en ang eng ong|14–15
+a trong an đọc là [a], a trong ang đọc là [ɑ]. e trong en, eng đọc là [ə]. o trong ong đọc là [u].
+== table|Ghép vần|14
+an en ang eng ong
+b: ban ben bang beng -
+p: pan pen pang peng -
+m: man men mang meng -
+f: fan fen fang feng -
+d: dan den dang deng dong
+t: tan - tang teng tong
+n: nan nen nang neng nong
+l: lan - lang leng long
+g: gan gen gang geng gong
+k: kan ken kang keng kong
+h: han hen hang heng hong
+@2
+== note|Thanh nhẹ|15
+Một số âm tiết không mang thanh điệu (cho dù chữ Hán của nó là thanh mấy), đọc rất nhẹ và ngắn, gọi là thanh nhẹ. Độ cao thay đổi tùy thanh của âm tiết đứng trước: māma, bái de, nǐmen, bàba. Khi viết phiên âm, thanh nhẹ không đánh dấu.
+== note|Nửa thanh ba|15–16
+Sau âm tiết thanh 3 là thanh 1, 2, 4 hoặc thanh nhẹ thì âm tiết đó đọc thành nửa thanh 3: chỉ đọc phần xuống giọng, không đọc phần lên giọng, rồi đọc ngay âm tiết sau. Ví dụ: yǔyī, hěn máng, wǔfàn, hǎo ma.
+== drill|BT1 Thanh điệu|16
+tā / tá / tǎ / tà / tā / 他 / 她
+māng / máng / mǎng / màng / máng / 忙
+hēn / hén / hěn / hèn / hěn / 很
+nān / nán / nǎn / nàn / nán / 难
+hān / hán / hǎn / hàn / Hànyǔ / 汉语
+bā / bá / bǎ / bà / bàba / 爸爸
+mā / má / mǎ / mà / māma / 妈妈
+gē / gé / gě / gè / gēge / 哥哥
+mēi / méi / měi / mèi / mèimei / 妹妹
+dī / dí / dǐ / dì / dìdi / 弟弟
+== drill|BT2 Thanh nhẹ|16
+māma / gēge / tā de / tāmen
+hóng de / máng ma / lái ma / bái de
+nǎinai / hǎo ma / bǎo le / pǎo le
+dìdi / mèimei / lèi ma / lèi le
+== drill|BT3 Nửa thanh 3|16
+hěn gāo / hěn nán / hěn dà / hǎo ba
+nǐ hē / nǐ lái / mǐfàn / hǎo le
+běn bān / běnlái / hěn bàng / hěn pàng
+== drill|BT4 Phân biệt âm, thanh điệu|17
+bàngōng / bàn kōng / dòng hóng / tōnghóng
+hěn nán / hěn lán / hán lěng / kěnéng
+hěn máng / hěn màn / nánfāng / nán fáng
+== drill|BT5 Nhận chữ và đọc|17
+爸爸 / 妈妈 / 好吗 / 忙吗 / 大吗
+难吗 / 很好 / 很忙 / 很大 / 很难
+== ex|BT5 (2)–(4) Đọc hội thoại|17
+A：你好吗？
+B：很好！
+A：你忙吗？
+B：很忙。
+A：汉语难吗？
+B：汉语不难。
+@3
+== ex|BT6 Trả lời câu hỏi|17
+(1) Nǐ máng ma? ____
+(2) Hànyǔ nán ma? ____
+(3) Nǐ bàba hǎo ma? ____
+(4) Tā máng ma? ____
+== ex|BT7 Hoàn thành hội thoại|17–18
+(1) A: ____ !
+B: Nǐ hǎo!
+(2) A: ____ ?
+B: Hěn máng.
+(3) A: ____ ?
+B: Hànyǔ bù nán.
+== write|BT8 Tập viết|18
+太汉语吗妈爸很忙他她难

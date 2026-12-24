@@ -1,0 +1,153 @@
+# 12|你在哪儿学习|Bạn học ở đâu|98–109
+@1
+== dialog|(一) 你在哪儿学习汉语|98
+A|你在哪儿学习汉语？|Nǐ zài nǎr xuéxí Hànyǔ?|Bạn học tiếng Hán ở đâu?
+B|在北京语言大学。|Zài Běijīng Yǔyán Dàxué.|Ở Đại học Ngôn ngữ Bắc Kinh.
+A|你们的老师怎么样？|Nǐmen de lǎoshī zěnmeyàng?|Thầy cô của các bạn thế nào?
+B|很好！|Hěn hǎo!|Rất tốt!
+A|你觉得学习汉语难吗？|Nǐ juéde xuéxí Hànyǔ nán ma?|Bạn thấy học tiếng Hán có khó không?
+B|我觉得语法不太难。听和说也比较容易，但是读和写很难。|Wǒ juéde yǔfǎ bú tài nán. Tīng hé shuō yě bǐjiào róngyì, dànshì dú hé xiě hěn nán.|Mình thấy ngữ pháp không khó lắm. Nghe và nói cũng tương đối dễ, nhưng đọc và viết thì rất khó.
+== dialog|(二) 你们的老师是谁|99
+A|我给你们介绍一下儿，这位是新同学，是我的同屋。|Wǒ gěi nǐmen jièshào yíxiàr, zhè wèi shì xīn tóngxué, shì wǒ de tóngwū.|Mình giới thiệu với các bạn một chút, đây là bạn học mới, là bạn cùng phòng của mình.
+B|你在哪个班学习？|Nǐ zài nǎ ge bān xuéxí?|Bạn học ở lớp nào?
+C|在103班。|Zài yāo líng sān bān.|Ở lớp 103.
+B|你们的老师是谁？|Nǐmen de lǎoshī shì shéi?|Giáo viên của các bạn là ai?
+C|我们的老师是林老师。|Wǒmen de lǎoshī shì Lín lǎoshī.|Giáo viên của chúng mình là thầy Lâm.
+== vocab|Từ mới|99–100
+语言|yǔyán|名|ngôn ngữ
+大学|dàxué|名|đại học
+怎么样|zěnmeyàng|代|như thế nào
+觉得|juéde|动|cảm thấy, cho rằng
+语法|yǔfǎ|名|ngữ pháp
+听|tīng|动|nghe
+和|hé|连|và
+说|shuō|动|nói, kể
+比较|bǐjiào|副、动|tương đối, so sánh
+容易|róngyì|形|dễ, dễ dàng
+读|dú|动|đọc
+写|xiě|动|viết
+但是|dànshì|连|nhưng
+给|gěi|介|tới, cho
+新|xīn|形|mới
+同学|tóngxué|名|bạn học, bạn cùng lớp
+同屋|tóngwū|名|bạn cùng phòng
+班|bān|名|lớp
+北京语言大学|Běijīng Yǔyán Dàxué|专名|Đại học Ngôn ngữ Bắc Kinh
+林|Lín|专名|họ Lâm
+@2
+== note|Câu hỏi với đại từ nghi vấn|100–101
+Dùng 谁, 什么, 哪, 哪儿 (哪里), 怎么, 怎么样, 几, 多少 để hỏi một sự vật hoặc số lượng cụ thể.
+你住哪儿？— 我住语言大学十楼。
+你是哪国人？— 我是加拿大人。
+谁叫玛丽？— 我叫玛丽。
+你学习什么？— 我学习汉语。
+你觉得这个大学怎么样？— 我觉得这个大学很好。
+Chú ý: ngoài cấu trúc "câu trần thuật + 吗", cuối các câu hỏi khác không thêm 吗. Không nói: *你是哪国人吗？
+== note|Định ngữ và trợ từ kết cấu 的|101–102
+Thành phần bổ nghĩa cho danh từ gọi là định ngữ, đặt trước danh từ; 的 đặt ngay sau định ngữ.
+1. Danh từ, đại từ làm định ngữ chỉ sở hữu thì thêm 的: 我的书, 他的词典, 老师的本子, 图书馆的书, 我们的老师.
+2. Cụm "很 + hình dung từ" làm định ngữ thì thêm 的: 很好的同学, 很好的老师, 很旧的词典, 很新的本子.
+3. Có khi không thêm 的: 男同学, 女同学, 中文书, 世界地图.
+== note|Giới từ 在 và 给|102–103
+在 + địa điểm đặt trước động từ, chỉ nơi xảy ra hành động: 我在北京语言大学学习。他在十楼住。
+给 chỉ đối tượng của hành động hoặc người tiếp nhận: 给你介绍一下，这是我同屋。下午，她给妈妈打电话。
+== note|Trọng âm câu (2)|103
+Định ngữ thường đọc nhấn mạnh, 的 luôn đọc nhẹ: 王老师是'我们的老师。那是'我的英文书。
+Cụm giới từ làm trạng ngữ, động từ lại có tân ngữ: nhấn cả hai tân ngữ, giới từ đọc nhẹ: 我在'语言大学学习'汉语。我给'你们介绍一个'朋友。
+== note|Ngữ điệu (2)|103–104
+Câu hỏi có đại từ nghi vấn: ngữ điệu tương đối cao, nhấn đại từ nghi vấn, cuối câu xuống giọng. 你学习'什么？ 我学习'汉语。
+@3
+== drill|BT1(1) Phân biệt âm, thanh điệu|104
+tóngwū / dòngwù / dàxué / dà xuě
+juéde / quēdiǎn / yǔyán / yùyán
+bǐjiào / bìyào / yǔfǎ / yī fǎ
+bàngōng lóu / jiàoxué lóu / gōngyù lóu / sùshè lóu
+== drill|BT1(2) Đọc cụm từ|104
+什么名字 / 什么老师 / 吃什么 / 喝什么
+身体怎么样 / 学习怎么样 / 爸爸怎么样 / 妈妈怎么样
+谁的书 / 谁的老师 / 谁的词典 / 谁的英文杂志
+老师的书 / 玛丽的老师 / 麦克的词典 / 我的英文杂志
+学习什么 / 学习语言 / 学习汉语 / 学习英语
+在中国 / 在北京 / 在学校 / 在语言大学
+男同学 / 女同学 / 男老师 / 女老师
+中文书 / 法文书 / 日文杂志 / 韩文杂志
+新同学 / 老同学 / 新杂志 / 旧杂志
+很多人 / 很多同学 / 很多老师 / 很多钱
+我妈妈 / 他哥哥 / 你弟弟 / 我们学校
+== vocab|Từ bổ sung|105
+文学|wénxué|名|văn học
+历史|lìshǐ|名|lịch sử
+法律|fǎlǜ|名|pháp luật
+经济|jīngjì|名|kinh tế
+认识|rènshi|动|nhận thức, biết
+旧|jiù|形|cũ
+老|lǎo|形|già
+== ex|BT2 Bài tập thay thế|105–106
+(1) A：你学习什么？
+B：我学习汉语。
+> 英语 · 法语 · 文学 · 法律 · 历史 · 经济
+(2) A：你们的老师是谁？
+B：我们的老师是王老师。
+> 张 Zhāng · 方 Fāng · 谢 Xiè · 高 Gāo · 黄 Huáng · 叶 Yè
+(3) A：你在哪儿学习？
+B：我也在语言大学学习。
+> 你们 · 他 · 他们 · 玛丽 · 麦克 · 张东
+(4) A：语言大学怎么样？
+B：很好。
+> 这个学校 · 你们的老师 · 爸爸的身体 · 她的学习
+(5) A：你觉得学习汉语难吗？
+B：我觉得不太难。
+> 发音 · 语法 · 听说 · 读写 · 写汉字
+== ex|BT3 Chọn từ điền vào chỗ trống|106–107
+> 比较 · 班 · 谁 · 听 · 觉得 · 介绍 · 新 · 的 · 说 · 怎么样
+(1) 我们在201 ____ 学习汉语。
+(2) 我 ____ 汉语的发音比较难。
+(3) 我 ____ ，你们 ____ 。
+(4) 你是哪个大学 ____ 学生？
+(5) ____ 是你们的老师？
+(6) 你觉得汉语的语法 ____ ？我觉得 ____ 难。
+(7) 我给你们 ____ 一下儿，这是我们班的 ____ 同学。
+== ex|BT4 Thêm 的 vào vị trí thích hợp|107
+(1) 这是谁汉语书？ ____
+(2) 这是我妈妈书。 ____
+(3) 你是哪个大学学生？ ____
+(4) 他们都是很好人。 ____
+(5) 玛丽老师是王老师。 ____
+(6) 这是我爸爸汉语词典。 ____
+@4
+== ex|BT5 Dùng đại từ nghi vấn đặt câu hỏi cho phần 【…】|107
+例：我叫【玛丽】。→ 你叫什么名字？
+(1) 【王老师】是我的老师。 → ____
+(2) 他的老师是【林老师】。 → ____
+(3) 我是【加拿大】人。 → ____
+(4) 我们学习【汉语】。 → ____
+(5) 我在【北京大学】学习。 → ____
+(6) 我住【十楼】。 → ____
+(7) 我觉得汉语的语法【不太难】。 → ____
+(8) 【五块五】一个。 → ____
+== ex|BT6 Sắp xếp từ thành câu|107–108
+例：老师 我们 是 王老师 的 → 我们的老师是王老师。
+(1) 都 · 汉语 · 留学生 · 学习 → ____
+(2) 你 · 韩国 · 吗 · 是 · 人 → ____
+(3) 什么 · 他 · 名字 · 叫 → ____
+(4) 是 · 国 · 麦克 · 哪 · 留学生 → ____
+(5) 你 · 住 · 也 · 八楼 · 吗 → ____
+(6) 是 · 你们 · 谁 · 老师 · 的 → ____
+== ex|BT7 Hoàn thành hội thoại|108
+A： ____ ？
+B：我叫张东。
+A： ____ ？
+B：我是中国学生。
+A： ____ ？
+B：我学习英语。
+A： ____ ？
+B：她是田芳。
+A： ____ ？
+B：她住五楼。
+A： ____ ？
+B：白老师是我们的老师。
+== ex|BT8 Diễn đạt thành đoạn|108
+我叫 ____ ，是 ____ 国留学生。她叫 ____ ，也是留学生。她是我的同班同学。我们都在 ____ 大学学习汉语。我们的老师是王老师。他是个很好的老师。
+这是张东，她是田芳，张东和田芳不是留学生，他们是中国学生，他们都学习英语。我们都是 ____ 大学的学生。认识他们我很高兴。我们是同学，也是好朋友。
+== write|BT9 Tập viết|109
+言语怎么样法同比觉得听说读写和

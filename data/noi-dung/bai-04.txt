@@ -1,0 +1,136 @@
+# 4|你去哪儿|Bạn đi đâu đấy|28–36
+@1
+== dialog|(一) 你去哪儿|28
+A|今天星期几？|Jīntiān xīngqī jǐ?|Hôm nay thứ mấy?
+B|今天星期二（一、三、四、五、六、天）。|Jīntiān xīngqī'èr (yī, sān, sì, wǔ, liù, tiān).|Hôm nay thứ ba (hai, tư, năm, sáu, bảy, chủ nhật).
+A|你去哪儿？|Nǐ qù nǎr?|Bạn đi đâu đấy?
+B|我去天安门，你去不去？|Wǒ qù Tiān'ānmén, nǐ qù bu qù?|Tôi đi Thiên An Môn, bạn có đi không?
+A|不去，我回学校。|Bú qù, wǒ huí xuéxiào.|Không đi, tôi về trường.
+B|再见！|Zàijiàn!|Tạm biệt!
+A|再见！|Zàijiàn!|Tạm biệt!
+== dialog|(二) 对不起|29
+A|对不起！|Duìbuqǐ!|Xin lỗi!
+B|没关系！|Méi guānxi!|Không sao!
+== vocab|Từ mới|29–30
+今天|jīntiān|名|hôm nay
+天|tiān|名|ngày
+昨天|zuótiān|名|hôm qua
+星期|xīngqī|名|tuần
+星期一|xīngqīyī|名|thứ hai
+星期二|xīngqī'èr|名|thứ ba
+星期三|xīngqīsān|名|thứ tư
+星期四|xīngqīsì|名|thứ năm
+星期五|xīngqīwǔ|名|thứ sáu
+星期六|xīngqīliù|名|thứ bảy
+星期天|xīngqītiān|名|chủ nhật
+几|jǐ|代|mấy, vài
+二|èr|数|hai
+三|sān|数|ba
+四|sì|数|bốn
+哪儿|nǎr|代|ở đâu
+那儿|nàr|代|ở đó, nơi đó, chỗ kia
+我|wǒ|代|tôi, tao, ta...
+回|huí|动|về, trở về, quay về
+学校|xuéxiào|名|trường học
+再见|zàijiàn|动|tạm biệt
+对不起|duìbuqǐ||xin lỗi
+没关系|méi guānxi||không có gì
+天安门|Tiān'ānmén|专名|Thiên An Môn
+@2
+== note|Thanh mẫu z c s|31–32
+z: âm đầu lưỡi trước, không bật hơi, tắc xát trong. Đầu lưỡi thẳng, chạm mặt sau răng trên, rồi hơi lùi lại cho hơi ma sát ra ngoài. Dây thanh không rung.
+c: vị trí giống z, cần bật mạnh hơi ra.
+s: âm đầu lưỡi trước. Đầu lưỡi tiếp cận sau răng cửa dưới, hơi từ chỗ mặt lưỡi và răng trên ma sát ra ngoài.
+== note|Vận mẫu -i sau z c s|32
+zi, ci, si có vận mẫu là nguyên âm [ɿ] đầu lưỡi trước, viết bằng chữ "i". Nhất định không đọc thành [i].
+== table|Ghép vần|30–31
+a e i ai ei ao ou an en ang eng ong
+z: za ze zi zai zei zao zou zan zen zang zeng zong
+c: ca ce ci cai - cao cou can cen cang ceng cong
+s: sa se si sai - sao sou san sen sang seng song
+== table|Ghép vần u- (z c s)|31
+u uo ui uan un
+z: zu zuo zui zuan zun
+c: cu cuo cui cuan cun
+s: su suo sui suan sun
+== table|Ghép vần u-|31
+ua uo uai ui uan un uang
+d: - duo - dui duan dun -
+t: - tuo - tui tuan tun -
+n: - nuo - - nuan - -
+l: - luo - - luan lun -
+g: gua guo guai gui guan gun guang
+k: kua kuo kuai kui kuan kun kuang
+h: hua huo huai hui huan hun huang
+-: wa wo wai wei wan wen wang
+== note|er và vần cuốn lưỡi|32–33
+Phát âm er: đặt lưỡi ở vị trí âm e, vừa nâng cong đầu lưỡi vừa phát âm: értóng, érzi, ěrjī, èrbǎi.
+er kết hợp với vần khác thành vần cuốn lưỡi: phiên âm thêm r sau vần, chữ Hán thêm 儿 (có lúc lược bỏ): huàr (画儿), nǎr (哪儿), wánr (玩儿).
+== note|Quy tắc viết và dấu cách âm|33
+Đầu âm tiết là u thì viết thành w: ua→wa, uo→wo, uai→wai, uei→wei, uan→wan, uen→wen, uang→wang.
+a, o, e đứng đầu âm tiết liền sau âm tiết khác thì dùng dấu cách âm ('): Tiān'ānmén.
+@3
+== drill|BT1 Thanh điệu|33–34
+ēr / ér / ěr / èr / ér / 儿 / 二
+sān / sán / sǎn / sàn / sān / 三
+sī / sí / sǐ / sì / sì / 四
+nā / ná / nǎ / nà / nàr / nǎr / 那儿 / 哪儿
+huī / huí / huǐ / huì / huí / 回
+xuē / xué / xuě / xuè / xué / 学
+xiāo / xiáo / xiǎo / xiào / xiào / 校
+zī / zí / zǐ / zì / zì / 子 / 字
+xī / xí / xǐ / xì / xì / 系
+== drill|BT2 er và vần cuốn lưỡi|34
+értóng / érzi / ěrjī / ěrduo / èr bǎi
+qù nǎr / qù nàr / huà huàr / yíxiàr / hǎowánr
+== drill|BT3 Phân biệt âm, thanh điệu|34
+zá / cā / sā / zé / cè / sè
+zì / cí / sì / zú / cū / sū
+zǎn / cān / sān / zāng / cāng / sāng
+zěn / cēn / sēn / zēng / céng / sēng
+zìdiǎn / cídiǎn / sì diǎn / sì tiān
+zàijiàn / cǎidiàn / xiànzài / bǐsài
+zǔguó / cùjìn / cǎisè / cāicè
+sùdù / dìtú / zájì / cáinéng
+cūnzi / sūnzi / sòngxíng / sòng xìn
+zuótiān / cuòwù / suǒyǐ / zuòyè
+cānjiā / zēngjiā / sànbù / yǔsǎn
+zuìhòu / suíhòu / dǎsǎo / bácǎo
+== drill|BT4(1) Nhận mặt chữ và đọc|34
+今天 / 明天 / 昨天 / 再见
+去哪儿 / 去那儿 / 去银行 / 去邮局
+去 / 去天安门 / 对不起 / 没关系
+星期一 / 星期二 / 星期三 / 星期四
+星期五 / 星期六 / 星期天 / 星期几
+@3,4
+== ex|BT4(2)–(3) Đọc hội thoại|35
+A：你去哪儿？
+B：回学校，你回不回？
+A：不回。我去天安门。
+B：再见！
+A：再见！
+A：对不起！
+B：没关系！
+@4
+== ex|BT5 Hoàn thành hội thoại|35
+(1) A: Nǐ qù nǎr?
+B: ____ , nǐ qù bu qù?
+A: Bú qù, wǒ huí xuéxiào.
+B: ____ .
+A: Zàijiàn!
+(2) A: Nǐ ____ ?
+B: Qù Tiān'ānmén, nǐ qù bu qù?
+A: ____ , ____ .
+B: Zàijiàn!
+A: ____ !
+(3) A: Duìbuqǐ.
+B: ____ !
+== ex|BT6 Từ ngữ thường dùng trên lớp|35–36
+(1) A: Wǒ wèn, nǐmen huídá, hǎo ma?
+B: Hǎo!
+(2) A: Duì bu duì?
+B: Duì le.
+(3) A: Dǒng le ma?
+B: Dǒng le.
+== write|BT7 Tập viết|36
+二三四今关星期几回校我那哪

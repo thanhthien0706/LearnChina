@@ -1,0 +1,101 @@
+# 8|苹果一斤多少钱|Một cân táo bao nhiêu tiền|63–69
+@1
+== dialog|Bài khóa (mua trái cây)|63–64
+A|你买什么？|Nǐ mǎi shénme?|Bạn mua gì?
+B|我买水果。苹果一斤多少钱？|Wǒ mǎi shuǐguǒ. Píngguǒ yì jīn duōshao qián?|Tôi mua hoa quả. Táo bao nhiêu tiền một cân?
+A|三块。|Sān kuài.|Ba đồng.
+B|三块？太贵了。两块五吧。|Sān kuài? Tài guì le. Liǎng kuài wǔ ba.|Ba đồng á? Đắt quá. Hai đồng rưỡi nhé.
+A|你要几斤？|Nǐ yào jǐ jīn?|Bạn muốn mấy cân?
+B|我买五斤。|Wǒ mǎi wǔ jīn.|Tôi mua năm cân.
+A|还要别的吗？|Hái yào biéde ma?|Còn muốn gì nữa không?
+B|橘子怎么卖？|Júzi zěnme mài?|Quýt bán thế nào?
+A|两块。|Liǎng kuài.|Hai đồng.
+B|要两斤。一共多少钱？|Yào liǎng jīn. Yígòng duōshao qián?|Lấy hai cân. Tổng cộng bao nhiêu tiền?
+A|一共十六块五（毛）。你给十六块吧。|Yígòng shíliù kuài wǔ (máo). Nǐ gěi shíliù kuài ba.|Tổng cộng mười sáu đồng năm (hào). Bạn trả mười sáu đồng thôi.
+B|给你钱。|Gěi nǐ qián.|Gửi bạn tiền.
+A|这是五十，找您三十四块。|Zhè shì wǔshí, zhǎo nín sānshísì kuài.|Đây là năm mươi, trả lại anh ba mươi tư đồng.
+== vocab|Từ mới|64–65
+买|mǎi|动|mua
+水果|shuǐguǒ|名|hoa quả
+苹果|píngguǒ|名|táo
+斤|jīn|量|cân (Trung Quốc, bằng 0,5kg)
+公斤|gōngjīn|量|cân, kg
+贵|guì|形|đắt
+了|le|助|trợ từ
+吧|ba|助|trợ từ: câu khẳng định, gợi ý, yêu cầu
+多少|duōshao|代|bao nhiêu
+多|duō|形|nhiều
+少|shǎo|形|ít
+块|kuài|量|đồng (đơn vị tiền của Trung Quốc; còn gọi 元 yuán)
+角|jiǎo|量|hào (còn gọi 毛 máo), bằng 1/10 đồng
+分|fēn|量|xu (bằng 1/100 đồng)
+还|hái|副|còn, vẫn còn
+别的|biéde|代|khác, cái khác
+橘子|júzi|名|quýt, quả quýt
+怎么|zěnme|代|thế nào
+卖|mài|动|bán
+两|liǎng|数|hai
+一共|yígòng|副|tổng cộng
+给|gěi|动|đưa, cho
+找|zhǎo|动|tìm, trả lại (tiền thừa)
+== note|Trợ từ ngữ khí 吧|65–66
+Biểu thị ngữ khí yêu cầu, thương lượng. Ví dụ: 太贵了，三块五吧。你给二十二块吧。
+== note|两 + lượng từ|66
+"2 + lượng từ" đọc là 两 (liǎng): 两个馒头, 两个人, 两国. Không nói 二个馒头, 二个人, 二国.
+@2
+== note|Trọng âm từ (2)|66
+Từ đa âm tiết có ba âm tiết trở lên, trọng âm rơi vào âm tiết cuối: túshūguǎn, liúxuéshēng, fēijīchǎng, huǒchēzhàn.
+== drill|BT1(1) Phân biệt âm, thanh điệu|66
+shū / běn / zhǐ / bǐ / dāo
+zhuō / yǐ / chá / bēi / bāo
+huà / huàr / zì / bào / xìn
+xié / wà / yī / mào / biǎo
+dānxīn / tán xīn / chítáng / shítáng
+tóuděng / tóu téng / dòngcí / tóngshì
+== drill|BT1(2) Phối hợp thanh điệu|66–67
+Běijīng / měi tiān / hǎochī / wǎncān
+yǐqián / yǔyán / kěnéng / lǚxíng
+fǔdǎo / xǐzǎo / kǒuyǔ / kěyǐ
+cǎisè / hǎokàn / zěnyàng / wǔfàn
+mǔqin / xǐhuan / jiějie / yǎnjing
+== drill|BT1(3) Vần cuốn lưỡi|67
+xiǎoháir / hǎowánr / méi shìr / liáotiānr
+yìdiǎnr / yíxiàr / yíhuìr / yíkuàir
+yǒudiǎnr / chàng gēr / yǎnjìngr / míngpáir
+qù nǎr / qù nàr / zài nǎr / zài zhèr
+== drill|BT1(4) Thanh nhẹ|67
+gāo de / dī de / nán de / nǚ de
+bái de / hóng de / lǜ de / rènao
+yuèliang / běnzi / jiǎozi / zhuōzi
+== drill|BT1(5) Đọc liền nhiều âm tiết|67
+liúxuéshēng / túshūguǎn / fēijīchǎng
+huǒchēzhàn / chūzūchē / dàshǐguǎn
+zúqiúchǎng / diànyǐngyuàn / yùndònghuì
+tàijíquán / huàzhuāngpǐn / xiǎochīdiàn
+tài guì le / tài suān le / tài là le
+tài tián le / tài xián le / tài yóu le
+tài pàng le / tài yuǎn le / tài lèi le
+tài kùn le / tài lěng le / tài rè le
+== drill|BT2 Nhận chữ và đọc|67
+买苹果 / 买馒头 / 买饺子 / 买米饭 / 买包子
+多少钱 / 多少斤 / 多少人 / 多少学生 / 多少老师
+还买吗 / 还要吗 / 还去吗 / 还吃吗 / 还喝吗
+还买 / 还要 / 还去 / 还吃 / 还喝
+@3
+== ex|BT3 Hoàn thành hội thoại|68
+(1) A: Nǐ mǎi shénme?
+B: ____ .
+A: Nǐ mǎi duōshao?
+B: ____ .
+A: Hái yào biéde ma?
+B: ____ . ____ ?
+A: Yígòng ____ .
+(2) A: ____ ?
+B: Wǒ mǎi júzi. Yì jīn duōshao qián?
+A: ____ .
+B: Wǒ mǎi wǔ jīn. Yígòng duōshao qián?
+A: ____ . ____ ?
+B: Bú yào. Xièxie!
+> 香蕉 xiāngjiāo (quả chuối) · 葡萄 pútao (nho) · 西瓜 xīguā (dưa hấu) · 梨 lí (quả lê) · 桃 táo (quả đào) · 草莓 cǎoméi (quả dâu tây)
+== write|BT4 Tập viết|69
+元毛分斤多少还买卖吧两别给找

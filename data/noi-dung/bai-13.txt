@@ -1,0 +1,191 @@
+# 13|这是不是中药|Đây có phải là thuốc Đông y không|110–123
+@1
+== dialog|(一) 这个黑箱子很重 (tại sân bay)|110
+A|你没有箱子吗？|Nǐ méiyǒu xiāngzi ma?|Bạn không có vali à?
+B|有啊。我的在这儿呢。|Yǒu a. Wǒ de zài zhèr ne.|Có chứ. Của mình ở đây này.
+A|我的很重，你的重不重？|Wǒ de hěn zhòng, nǐ de zhòng bu zhòng?|Của mình nặng lắm, của bạn có nặng không?
+B|这个黑的很重，那个红的比较轻。|Zhè ge hēi de hěn zhòng, nà ge hóng de bǐjiào qīng.|Cái màu đen này rất nặng, cái màu đỏ kia tương đối nhẹ.
+A|你的箱子很新，我的很旧。|Nǐ de xiāngzi hěn xīn, wǒ de hěn jiù.|Vali của bạn mới quá, của mình cũ lắm.
+B|那个新的是朋友的。这个旧的是我的。|Nà ge xīn de shì péngyou de. Zhè ge jiù de shì wǒ de.|Cái mới kia là của bạn mình. Cái cũ này mới là của mình.
+== dialog|(二) 这是不是中药 (tại hải quan)|111
+A|先生，这些黑的是什么东西？|Xiānsheng, zhèxiē hēi de shì shénme dōngxi?|Thưa ông, những thứ màu đen này là gì vậy?
+B|这是一些药。|Zhè shì yìxiē yào.|Đây là một ít thuốc.
+A|什么药？|Shénme yào?|Thuốc gì?
+B|中药。|Zhōngyào.|Thuốc Đông y.
+A|这是不是药？|Zhè shì bu shì yào?|Đây có phải là thuốc không?
+B|这不是药，这是茶叶。|Zhè bú shì yào, zhè shì cháyè.|Đây không phải thuốc, đây là lá trà.
+A|那个箱子里是什么？|Nà ge xiāngzi li shì shénme?|Trong vali kia là gì?
+B|都是日用品。有两件衣服、一把雨伞和一瓶香水，还有一本书、一本词典、两张光盘和三支笔。|Dōu shì rìyòngpǐn. Yǒu liǎng jiàn yīfu, yì bǎ yǔsǎn hé yì píng xiāngshuǐ, hái yǒu yì běn shū, yì běn cídiǎn, liǎng zhāng guāngpán hé sān zhī bǐ.|Đều là đồ dùng hằng ngày. Có hai bộ quần áo, một cái ô và một lọ nước hoa, còn có một quyển sách, một quyển từ điển, hai đĩa quang và ba cây bút.
+@2
+== vocab|Từ mới|112–113
+没有|méiyǒu|动、副|không có, chưa có
+箱子|xiāngzi|名|cái hòm, vali, rương
+有|yǒu|动|có
+这儿|zhèr|代|đây, ở đây
+重|zhòng|形|nặng
+黑|hēi|形|đen
+红|hóng|形|đỏ
+轻|qīng|形|nhẹ
+旧|jiù|形|cũ
+药|yào|名|thuốc
+中药|zhōngyào|名|thuốc bắc, thuốc đông y
+西药|xīyào|名|thuốc tây
+茶叶|cháyè|名|lá chè
+里|lǐ|名|trong, bên trong
+日用品|rìyòngpǐn|名|đồ dùng hàng ngày
+件|jiàn|量|cái, chiếc
+衣服|yīfu|名|quần áo
+把|bǎ|量|chiếc, cái (ô, ghế...)
+雨伞|yǔsǎn|名|cái ô, dù
+雨|yǔ|名|mưa
+瓶|píng|名、量|chai, lọ
+香水|xiāngshuǐ|名|nước hoa
+水|shuǐ|名|nước
+本|běn|量|quyển, cuốn
+词典|cídiǎn|名|từ điển
+张|zhāng|量|miếng, tờ (giấy...)
+光盘|guāngpán|名|CD, VCD, DVD
+支|zhī|量|cái (bút)
+笔|bǐ|名|bút, bút lông
+== note|这是一些药 (lượng từ 些)|113
+些 biểu thị số lượng không xác định, thường dùng sau 一, 哪, 这, 那: 一些人, 一些书, 哪些书, 这些东西.
+些 chỉ dùng với số từ "一", không kết hợp với số từ khác.
+@3
+== note|Câu vị ngữ hình dung từ|113–114
+Dùng để miêu tả và đánh giá: 这个箱子很重。汉字很难。
+Phủ định: 不 + hình dung từ: 我不忙。汉语不太难。那个箱子不重。
+Không thêm 是 giữa chủ ngữ và vị ngữ. Không nói: *我是很忙。*我们老师是很好。
+Trước hình dung từ thường có phó từ; nếu không, câu mang ý so sánh: 这个汉字难，(那个汉字不难。) 这个箱子重，(那个箱子轻。)
+== note|Câu hỏi chính phản|114
+Ghép hình thức khẳng định và phủ định của thành phần chính trong vị ngữ.
+他是不是老师？/ 他是老师不是？ — 是。/ 不是。
+你去不去？/ 你去不去银行？/ 你去银行不去？ — 去。/ 不去。
+你忙不忙？ — 很忙。/ 不忙。
+== note|Kết cấu chữ 的|115
+Thêm 的 sau danh từ, đại từ, hình dung từ, động từ hoặc cụm từ; cả cụm có vai trò như danh từ.
+这些箱子是谁的？ — 新的是朋友的，旧的是我的。
+这是谁的书？ — 我爸爸的。
+== note|Trọng âm từ (3), ngữ điệu (3)|115
+Trọng âm của từ đa âm tiết phần lớn rơi vào âm tiết cuối: 汉语学院, 英语词典, 中国地图.
+Câu hỏi chính phản: ngữ điệu tương đối cao, nhấn phần khẳng định, đọc nhẹ phần phủ định, cuối câu xuống giọng: 这'是不是中药？↘ 你'去不去邮局？↘ 你'吃不吃饺子？↘
+== drill|BT1(1) Phân biệt âm, thanh điệu|116
+zhōngyào / zhòngyào / xiāngzi / xiàngzhǐ
+cídiǎn / zìdiǎn / nǎr / nàr
+yīfu / yùfù / yǔsǎn / yì shǎn
+== drill|BT1(2) Đọc liền nhiều âm tiết|116
+rìyòngpǐn / bìxūpǐn / gōngyìpǐn
+yìnshuāpǐn / zhǎnlǎnpǐn / huàzhuāngpǐn
+== drill|BT1(3) Đọc cụm từ|116
+一件衣服 / 一张光盘 / 一把雨伞 / 一个本子
+一瓶香水 / 一支笔 / 一本书 / 一本词典
+谁的包 / 谁的报纸 / 谁的书 / 谁的药
+谁的笔 / 谁的光盘 / 谁的地图 / 什么词典
+我的 / 他的 / 老师的 / 留学生的
+新的 / 旧的 / 黑的 / 红的
+有没有 / 是不是 / 吃不吃 / 喝不喝
+听不听 / 说不说 / 读不读 / 写不写
+买不买词典 / 要不要米饭 / 在不在家 / 换不换人民币
+词典好不好 / 箱子重不重 / 汉字难不难 / 学习忙不忙
+学习不学习 / 欢迎不欢迎 / 知道不知道 / 工作不工作
+@4
+== vocab|Từ bổ sung|116–117
+包|bāo|名|túi, cái bao
+圆珠笔|yuánzhūbǐ|名|bút bi
+铅笔|qiānbǐ|名|bút chì
+报纸|bàozhǐ|名|báo
+地图|dìtú|名|bản đồ
+椅子|yǐzi|名|ghế, cái ghế
+冰淇淋|bīngqílín|名|kem
+洗手间|xǐshǒujiān|名|nhà vệ sinh (厕所 cèsuǒ)
+== ex|BT2 Bài tập thay thế|116–119
+(1) A：这是什么？
+B：这是药。
+A：这是什么药？
+B：中药。(这是中药。)
+> 茶叶 → 中国茶叶 · 词典 → 汉英词典 · 光盘 → 英语光盘 · 杂志 → 中文杂志 · 地图 → 中国地图
+(2) A：你有没有箱子？
+B：有。
+A：你的箱子重不重？
+B：很重。
+> 中文书 / 新 · 词典 / 好 · 中文光盘 / 多 · 雨伞 / 新
+(3) A：这个箱子是谁的？
+B：是我的。
+A：那个是不是你的？
+B：不是。
+> 本 书 · 把 椅子 · 件 衣服 · 瓶 香水 · 支 笔 · 把 雨伞
+(4) A：这些是不是药？
+B：不是。(这些不是药。)
+> 茶叶 · 酒 · 词典 · 光盘 · 地图 · 报纸
+(5) A：你去不去银行？
+B：去。
+> 去 食堂 · 吃 包子 · 喝 啤酒 · 买 汉语词典 · 要 杂志 · 学 英语
+(6) A：你买苹果不买？
+B：不买，我买橘子。
+> 书 / 词典 · 报 / 地图 · 圆珠笔 / 铅笔 · 杂志 / 报纸 · 酒 / 茶叶
+== ex|BT3 Chọn lượng từ điền vào chỗ trống|119
+> 瓶 · 把 · 本 · 支 · 盒 · 个 · 位 · 张 · 件
+(1) 一 ____ 雨伞
+(2) 两 ____ 香水
+(3) 三 ____ 老师
+(4) 四 ____ 箱子
+(5) 五 ____ 书
+(6) 六 ____ 光盘
+(7) 七 ____ 词典
+(8) 八 ____ 笔
+(9) 十 ____ 衣服
+== ex|BT4 Đặt từ trong ngoặc vào vị trí A/B/C/D|119
+(1) A 这些 B 是书，那些 C 都 D 是书。（也） ____
+(2) A 我们 B 是 C 留学生。（都） ____
+(3) 我 A 住十楼，B 她 C 住 D 十楼。（也） ____
+(4) 她爸爸 A 是中国人，B 她妈妈 C 是 D 中国人。（也） ____
+(5) 她 A 学习汉语，我也 B 学习汉语，C 我们 D 学习汉语。（都） ____
+(6) 我 A 买书，B 买 C 两张 D 光盘。（还） ____
+== ex|BT5 Trả lời câu hỏi|119–120
+例 — A：你去不去银行？ B：我不去银行。
+(1) 你去不去洗手间？ ____
+(2) 你回不回宿舍？ ____
+(3) 你有没有大箱子？ ____
+(4) 你的箱子重不重？ ____
+(5) 你要不要杂志？ ____
+(6) 你的车新不新？ ____
+(7) 你吃不吃面包？ ____
+(8) 你喝不喝啤酒？ ____
+@5
+== ex|BT6 Hoàn thành hội thoại|120–121
+例 — A：你写汉字不写？ B：我不写汉字。
+(1) A： ____ ？
+B：这是我的本子。
+(2) A： ____ ？
+B：我不去洗手间。
+(3) A： ____ ？
+B：我要茶。
+(4) A： ____ ？
+B：我买冰淇淋。
+(5) A： ____ ？
+B：她不喝鸡蛋汤。
+(6) A： ____ ？
+B：我不买光盘。
+(7) A： ____ ？
+B：我有手机。
+(8) A： ____ ？
+B：我的手机不新。
+== ex|BT7 Dùng đại từ nghi vấn đặt câu hỏi cho phần 【…】|121–122
+例：【王老师】是我们的老师。→ 谁是你们的老师？
+(1) 【玛丽】是我的朋友。 ____
+(2) 张东是【白老师】的学生。 ____
+(3) 【那个】箱子很重。 ____
+(4) 他是【我们大学的】校长。 ____
+(5) 那是【中】药。 ____
+(6) 这是【英汉】词典。 ____
+(7) 这是【汉语】书。 ____
+(8) 【这些】都是英文书。 ____
+(9) 我喝【茶】。 ____
+(10) 她住【二十六】楼。 ____
+== ex|BT8 Nhìn tranh và nói|122
+A：这是什么？
+B：这是 ____ 。
+A：那些是什么？
+B：那些是 ____ 。
+> 电脑 diànnǎo · 主机 zhǔjī · 显示器 xiǎnshìqì · 键盘 jiànpán · 开关 kāiguān · 鼠标 shǔbiāo · 光盘 guāngpán · 插头 chātóu · 插座 chāzuò · 打印机 dǎyìnjī
+== write|BT9 Tập viết|123
+有词雨伞衣服东西新旧团件水红笔

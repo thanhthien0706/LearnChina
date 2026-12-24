@@ -1,0 +1,94 @@
+# 9|我换人民币|Tôi đổi tiền nhân dân tệ|70–75
+@1
+== dialog|Bài khóa (đổi tiền ở ngân hàng)|70–71
+玛丽|下午我去图书馆，你去不去？|Xiàwǔ wǒ qù túshūguǎn, nǐ qù bu qù?|Buổi chiều mình đi thư viện, bạn có đi không?
+麦克|我不去。我要去银行换钱。|Wǒ bú qù. Wǒ yào qù yínháng huàn qián.|Mình không đi. Mình phải ra ngân hàng đổi tiền.
+麦克|小姐，我换钱。|Xiǎojie, wǒ huàn qián.|Chào cô, tôi muốn đổi tiền.
+营业员|您换什么钱？|Nín huàn shénme qián?|Anh đổi tiền gì?
+麦克|我换人民币。|Wǒ huàn rénmínbì.|Tôi đổi nhân dân tệ.
+营业员|换多少？|Huàn duōshao?|Đổi bao nhiêu ạ?
+麦克|二百美元。|Èr bǎi měiyuán.|Hai trăm đô la Mỹ.
+营业员|请等一会儿……先生，给您钱。|Qǐng děng yíhuìr…… Xiānsheng, gěi nín qián.|Xin đợi một lát…… Thưa anh, gửi anh tiền.
+营业员|请数数。|Qǐng shǔshu.|Mời anh đếm lại.
+麦克|对了。谢谢！|Duì le. Xièxie!|Đúng rồi. Cảm ơn!
+营业员|不客气！|Bú kèqi!|Không có gì!
+== vocab|Từ mới|71–72
+下午|xiàwǔ|名|buổi chiều
+上午|shàngwǔ|名|buổi sáng
+图书馆|túshūguǎn|名|thư viện
+要|yào|能愿|muốn; cần
+换|huàn|动|đổi; thay
+小姐|xiǎojie|名|cô gái
+营业员|yíngyèyuán|名|nhân viên giao dịch, nhân viên cửa hàng
+人民币|rénmínbì|名|đồng nhân dân tệ
+人民|rénmín|名|nhân dân
+百|bǎi|数|trăm
+千|qiān|数|nghìn
+万|wàn|数|mười nghìn, vạn
+美元|měiyuán|名|đô la Mỹ
+港币|gǎngbì|名|đô la Hồng Kông
+日元|rìyuán|名|đồng Yên Nhật
+欧元|ōuyuán|名|đồng Euro
+等|děng|动|đợi, chờ
+一会儿|yíhuìr|名、副|một lúc, một lát
+先生|xiānsheng|名|ông, ngài
+数|shǔ|动|đếm
+== note|先生、小姐; 请等一会儿|72
+"先生" dùng để xưng hô với nam giới, "小姐" với nữ giới (chưa kết hôn): 王小姐, 张先生.
+请等一会儿: xin vui lòng chờ đợi một lát.
+@2
+== note|Cách đọc ba thanh 3 liền nhau|72–73
+Nói chung hai thanh 3 trước đọc thành thanh 2, thanh thứ ba vẫn đọc thanh 3 (hoặc nửa thanh 3). Nếu muốn nhấn mạnh âm tiết thanh 3 đầu tiên hoặc sau nó có ngừng ngắt thì đọc nửa thanh 3.
+五百美元: 五 và 百 đọc thanh 2, 美 đọc nửa thanh 3. 我很好: 我 đọc nửa thanh 3, 很 đọc thanh 2, 好 đọc thanh 3.
+== drill|BT1(1) Phân biệt âm, thanh điệu|73
+shàng / xià / huí / guò / qǐ
+lái / qù / jìn / chū / huán
+tīng / shuō / dú / xiě / yì
+jiǎng / jiě / wèn / dá / liàn
+huàn qián / fàn qián / měiyuán / měi nián
+xiānsheng / shān shang / kèqi / kěqì
+duìhuàn / tuìhuàn / yíbàn / yìbān
+== drill|BT1(2) Đọc liền nhiều âm tiết|73
+yǒu shíhou / qù yínháng / huàn měiyuán
+qù shāngdiàn / mǎi dōngxi / zhǎo língqián
+wǔbǎi yuán / zhǎnlǎnguǎn / hěn hǎokàn
+kāi wánxiào / méi guānxi / yǒu yìsi
+== drill|BT1(3) Biến điệu của 不|73
+bù shuō / bù duō / bù néng / bù lái
+bù hǎo / bù mǎi / bú jiè / bú xiè
+== drill|BT1(4) Phối hợp thanh điệu|73–74
+diànchē / miànbāo / dàshēng / diàndēng
+fùxí / kèwén / liànxí / wèntí
+Hànyǔ / wàiyǔ / zhèlǐ / nàlǐ
+guìxìng / yùndòng / yànhuì / kàn bìng
+yuèliang / piàoliang / xièxie / dàifu
+== drill|BT2(1) Nhận chữ và đọc|74
+给你 / 给我 / 给他 / 给你们 / 给他们 / 给老师
+一百 / 二百 / 三百 / 五百 / 六百 / 八百
+今天下午 / 明天下午 / 星期三下午
+@2,3
+== ex|BT2(2) Đọc hội thoại|74
+A：先生，我要换钱。
+B：您换什么钱？
+A：我换五万日元的人民币。
+B：请等一会儿……小姐，给您钱。您数数。
+A：对了。谢谢！
+B：不客气！
+@3
+== ex|BT3 Hoàn thành hội thoại|74–75
+(1) A: Nín huàn shénme qián?
+B: ____ .
+A: Qǐng děng yíhuìr… Gěi nín qián.
+B: ____ !
+A: Bú kèqi!
+(2) A: ____ ?
+B: Bú qù, wǒ qù yínháng.
+(3) A: ____ , ____ .
+B: Wǒ huàn rénmínbì.
+A: ____ , ____ .
+B: Xièxie!
+A: ____ !
+== ex|BT4 Diễn đạt thành đoạn|75
+玛丽问我去不去图书馆，我说，不去，我要去银行换钱。银行的小姐问我换什么钱，我说，换五百美元的人民币。
+== write|BT5 Tập viết|75
+上下午小百千万美民先生客气

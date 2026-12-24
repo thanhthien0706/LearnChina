@@ -1,0 +1,130 @@
+# 5|这是王老师|Đây là thầy giáo Vương|37–45
+@1
+== dialog|Bài khóa|37–38
+A|这是王老师，这是我爸爸。|Zhè shì Wáng lǎoshī, zhè shì wǒ bàba.|Đây là thầy Vương, đây là bố em.
+B|王老师，您好！|Wáng lǎoshī, nín hǎo!|Chào thầy Vương ạ!
+C|您好！请进！请坐！请喝茶！|Nín hǎo! Qǐng jìn! Qǐng zuò! Qǐng hē chá!|Chào anh! Mời vào! Mời ngồi! Mời uống trà!
+B|谢谢！|Xièxie!|Cảm ơn!
+C|不客气！|Bú kèqi!|Đừng khách sáo!
+C|工作忙吗？|Gōngzuò máng ma?|Công việc có bận không?
+B|不太忙。|Bú tài máng.|Không bận lắm.
+C|身体好吗？|Shēntǐ hǎo ma?|Sức khỏe có tốt không?
+B|很好！|Hěn hǎo!|Rất tốt!
+== vocab|Từ mới|38–39
+这|zhè|代|đây, này
+是|shì|动|là
+老师|lǎoshī|名|thầy giáo
+您|nín|代|ngài
+请|qǐng|动|mời
+进|jìn|动|vào
+坐|zuò|动|ngồi
+喝|hē|动|uống
+茶|chá|名|trà, chè
+谢谢|xièxie|动|cảm ơn
+不客气|bú kèqi||không có gì
+客气|kèqi|形|khách khí, lịch sự
+工作|gōngzuò|名、动|công việc, làm việc
+身体|shēntǐ|名|sức khỏe, thân thể
+十|shí|数|mười
+日|rì|名|ngày
+王|Wáng|专名|họ Vương
+@2
+== note|Thanh mẫu zh ch sh r|40
+zh: âm đầu lưỡi quặt, không bật hơi, tắc xát trong. Đầu lưỡi cong lên chạm ngạc cứng. Dây thanh không rung.
+ch: vị trí giống zh, cần bật hơi mạnh.
+sh: âm đầu lưỡi quặt, xát trong. Đầu lưỡi cong lên tiếp cận ngạc cứng. Dây thanh không rung.
+r: vị trí giống sh, nhưng là âm xát đục. Dây thanh rung.
+== note|Vận mẫu -i sau zh ch sh r|41
+zhi, chi, shi, ri có vận mẫu là nguyên âm [ʅ] đầu lưỡi sau, viết bằng chữ i. Nhất định không đọc thành [i].
+== table|Ghép vần (1)|39
+a e i ai ei ao ou
+zh: zha zhe zhi zhai zhei zhao zhou
+ch: cha che chi chai - chao chou
+sh: sha she shi shai shei shao shou
+r: - re ri - - rao rou
+== table|Ghép vần (2)|39
+an en ang eng ong
+zh: zhan zhen zhang zheng zhong
+ch: chan chen chang cheng chong
+sh: shan shen shang sheng -
+r: ran ren rang reng rong
+== table|Ghép vần (3)|39
+u ua uo uai ui uan un uang
+zh: zhu zhua zhuo zhuai zhui zhuan zhun zhuang
+ch: chu chua chuo chuai chui chuan chun chuang
+sh: shu shua shuo shuai shui shuan shun shuang
+r: ru rua ruo - rui ruan run -
+@3
+== drill|BT1 Thanh điệu|41
+zhē / zhé / zhě / zhè / zhè / 这
+shī / shí / shǐ / shì / shí / shì / 十 / 是
+shū / shú / shǔ / shù / shū / 书
+zhī / zhí / zhǐ / zhì / zázhì / 杂志
+shuī / shuí / shuǐ / shuì / shuǐ / 水
+shī / shí / shǐ / shì / lǎoshī / 老师
+rēn / rén / rěn / rèn / rén / 人
+shēn / shén / shěn / shèn / shēn / 身
+zuō / zuó / zuǒ / zuò / zuò / 作 / 坐
+== drill|BT2 Phân biệt âm, thanh điệu|41–42
+zhī / chī / shì / rì / zhè / chē / shè / rè
+zhàn / chǎn / shān / rán / zhāng / cháng / shàng / ràng
+zhēn / chèn / shén / rén / zhèng / chéng / shēng / réng
+zá / zhá / cā / chá / sǎ / shǎ
+zé / zhé / cè / chè / sè / shè
+zì / zhì / cí / chí / sì / shì
+sìshí / shísì / xiūxi / xiāoxi
+zhīdào / chídào / zhēnchéng / zhēnzhèng
+Chángchéng / chángzhǎng / Zhōngwén / chōngfèn
+chēzhàn / qīxiàn / chūntiān / qiūtiān
+chéngnián / qīngnián / chuán shang / chuáng shang
+shīwàng / xīwàng / shāngxīn / xiāngxìn
+zhījǐ / shíjī / shènglì / jīnglǐ
+shēnghuó / jīngguò / shāngdiàn / jiàn miàn
+rènshi / línshí / rénlì / rìlì
+== drill|BT3 Biến điệu thanh 3|42
+jiǎndān / hǎi biān / hǎixiān / hǎo chī
+biǎoyáng / gǎnjué / jiǎnchá / lǚxíng
+yǔfǎ / chǎngzhǎng / biǎoyǎn / kěyǐ
+bǐsài / děngdài / biǎoshì / gǎnxiè
+nǎinai / ěrduo / yǐzi / sǎngzi
+== drill|BT4(1) Số 1–10 (tập kèm ký hiệu tay, xem tr.42)|42
+一 / 二 / 三 / 四 / 五 / 六 / 七 / 八 / 九 / 十
+== drill|BT4(2)–(3) Nhận mặt chữ và đọc|42–43
+星期一 / 星期二 / 星期三 / 星期四
+星期五 / 星期六 / 星期天 / 星期日
+您好 / 请进 / 请坐 / 请喝茶
+谢谢 / 不客气 / 工作忙 / 身体好
+@3,4
+== ex|BT4(4) Đọc hội thoại|43
+A：这是王老师，这是我爸爸。
+B：王老师，您好！
+C：您好！请进！请坐！请喝茶！
+B：谢谢！
+C：不客气！
+C：工作忙吗？
+B：不太忙。
+C：身体好吗？
+B：很好！
+@4
+== ex|BT5 Hoàn thành hội thoại|43–44
+(1) A: Zhè shì Wáng lǎoshī, zhè shì wǒ bàba.
+B: ____ , ____ .
+C: Nín hǎo! Qǐng jìn! Qǐng zuò! Qǐng hē chá!
+B: ____ !
+C: Bú kèqi!
+(2) A: Gōngzuò máng ma?
+B: ____ .
+A: Shēntǐ hǎo ma?
+B: ____ !
+(3) A: ____ , ____ .
+B: Wáng lǎoshī, nín hǎo!
+C: ____ ! ____ ! ____ ! ____ !
+B: Xièxie!
+C: ____ !
+(4) A: ____ ?
+B: Bú tài máng.
+A: ____ ?
+B: Hěn hǎo!
+== write|BT6 Tập viết|44
+十工作日是这进老师身体谢
+== alltables|Bảng kết hợp thanh mẫu – vận mẫu|45

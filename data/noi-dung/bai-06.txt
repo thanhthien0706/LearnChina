@@ -1,0 +1,144 @@
+# 6|我学习汉语|Tôi học tiếng Hán|46–55
+@1
+== dialog|(一) 我学习汉语|46–47
+麦克|请问，你贵姓？|Qǐngwèn, nǐ guìxìng?|Xin hỏi, quý danh của bạn là gì?
+张东|我姓张。|Wǒ xìng Zhāng.|Tôi họ Trương.
+麦克|你叫什么名字？|Nǐ jiào shénme míngzi?|Bạn tên là gì?
+张东|我叫张东。|Wǒ jiào Zhāng Dōng.|Tôi tên là Trương Đông.
+麦克|你是哪国人？|Nǐ shì nǎ guó rén?|Bạn là người nước nào?
+张东|我是中国人。你是哪国人？|Wǒ shì Zhōngguó rén. Nǐ shì nǎ guó rén?|Tôi là người Trung Quốc. Bạn là người nước nào?
+麦克|我是美国人。|Wǒ shì Měiguó rén.|Tôi là người Mỹ.
+张东|你学习什么？|Nǐ xuéxí shénme?|Bạn học gì?
+麦克|我学习汉语。|Wǒ xuéxí Hànyǔ.|Tôi học tiếng Hán.
+张东|汉语难吗？|Hànyǔ nán ma?|Tiếng Hán có khó không?
+麦克|汉字很难，发音不太难。|Hànzì hěn nán, fāyīn bú tài nán.|Chữ Hán rất khó, phát âm không khó lắm.
+== vocab|Từ mới 1–11|48–49
+请问|qǐngwèn|动|xin hỏi
+问|wèn|动|hỏi, tìm hiểu
+贵姓|guìxìng|名|quý danh
+姓|xìng|动、名|họ
+叫|jiào|动|gọi, tên là
+名字|míngzi|名|tên
+哪|nǎ|代|nào
+国|guó|名|quốc gia
+人|rén|名|người
+学习|xuéxí|动|học tập
+汉字|Hànzì|名|chữ Hán
+发音|fāyīn|名、动|phát âm
+麦克|Màikè|专名|Mike
+张东|Zhāng Dōng|专名|Trương Đông
+== vocab|Tên nước|49
+中国|Zhōngguó|名|Trung Quốc
+德国|Déguó|名|nước Đức
+俄国|Éguó|名|nước Nga
+法国|Fǎguó|名|nước Pháp
+韩国|Hánguó|名|Hàn quốc
+美国|Měiguó|名|nước Mỹ
+日本|Rìběn|名|nước Nhật
+英国|Yīngguó|名|nước Anh
+== note|Họ tên người Trung Quốc; 贵姓|50
+Tên người Trung Quốc gồm họ và tên, họ đứng trước, tên đứng sau. Họ thường có một chữ Hán, một số ít hai chữ; tên gồm một hoặc hai chữ. Ví dụ: 王 伟国, 张 东, 田 芳.
+贵姓 là cách nói kính trọng (lịch sự) khi hỏi họ tên.
+@2
+== dialog|(二) 这是什么书|47–48
+A|这是什么？|Zhè shì shénme?|Đây là cái gì?
+B|这是书。|Zhè shì shū.|Đây là sách.
+A|这是什么书？|Zhè shì shénme shū?|Đây là sách gì?
+B|这是中文书。|Zhè shì Zhōngwén shū.|Đây là sách tiếng Trung.
+A|这是谁的书？|Zhè shì shéi de shū?|Đây là sách của ai?
+B|这是老师的书。|Zhè shì lǎoshī de shū.|Đây là sách của thầy giáo.
+A|那是什么？|Nà shì shénme?|Kia là cái gì?
+B|那是杂志。|Nà shì zázhì.|Kia là tạp chí.
+A|那是什么杂志？|Nà shì shénme zázhì?|Kia là tạp chí gì?
+B|那是英文杂志。|Nà shì Yīngwén zázhì.|Kia là tạp chí tiếng Anh.
+A|那是谁的杂志？|Nà shì shéi de zázhì?|Kia là tạp chí của ai?
+B|那是我朋友的杂志。|Nà shì wǒ péngyou de zázhì.|Kia là tạp chí của bạn tôi.
+== vocab|Từ mới 12–19|49–50
+什么|shénme|代|cái gì
+书|shū|名|sách
+谁|shéi/shuí|代|ai
+的|de|助|trợ từ (sở hữu)
+那|nà|代|đó, đấy, kia
+杂志|zázhì|名|tạp chí
+中文|Zhōngwén|名|Trung văn
+英文|Yīngwén|名|tiếng Anh
+朋友|péngyou|名|bạn bè
+== vocab|…文 (các thứ tiếng)|49–50
+阿拉伯文|Ālābówén|名|tiếng Ả rập
+德文|Déwén|名|tiếng Đức
+俄文|Éwén|名|tiếng Nga
+法文|Fǎwén|名|tiếng Pháp
+韩文|Hánwén|名|tiếng Hàn
+日文|Rìwén|名|tiếng Nhật
+西班牙文|Xībānyáwén|名|tiếng Tây Ban Nha
+== note|Trọng âm từ (1)|51
+Trong từ song âm tiết hoặc đa âm tiết có một âm tiết đọc nhấn mạnh hơn. Phần lớn trọng âm rơi vào âm tiết cuối: Hànyǔ, fāyīn, Yīngyǔ, xīngqī, dàxué, wénhuà. Một số rơi vào âm tiết đầu: míngzi, dàifu, xuésheng.
+== drill|BT1(1) Phân biệt âm, thanh điệu|51
+dàxué / dà xuě / xuéxí / xuéqī
+Yīngyǔ / yīnyuè / Fǎyǔ / fānyì
+Rìyǔ / lìyú / yān jiǔ / yánjiū
+== drill|BT1(2) Biến điệu thanh ba|51–52
+qǐng chī / qǐng hē / qǐng tīng / qǐng shuō
+hěn nán / hěn máng / hěn hóng / hěn téng
+hěn lěng / hěn kě / měihǎo / shǒubiǎo
+hěn dà / wǒ pà / hěn màn / hěn è
+hǎo ma / xiǎo ma / lǎo de / shǎo le
+@3
+== drill|BT1(3) Thanh nhẹ|52
+zhuōzi / duōshao / duōme / qīngchu
+liángkuai / zánmen / máfan / míngzi
+dǒng ma / lěng ma / zěnme / nuǎnhuo
+wèile / tòngkuai / dàifu / tàidu
+== drill|BT1(4) Phối hợp thanh điệu|52
+fēijī / xīngqī / gōngjīn / kāfēi
+xīnwén / yāoqiú / qīngnián / kēxué
+gāngbǐ / hēibǎn / tīngxiě / gōnglǐ
+fānyì / tiānqì / gānjìng / gāoxìng
+tāmen / xiūxi / dōngxi / xiāoxi
+== ex|BT2 Trả lời câu hỏi|52
+(1) Nǐ jiào shénme míngzi? ____
+(2) Nǐ shì nǎ guó rén? ____
+(3) Nǐ xuéxí shénme? ____
+(4) Hànyǔ nán ma? ____
+== ex|BT3 Hoàn thành hội thoại|52–53
+(1) A: ____ ?
+B: Wǒ xìng Zhāng.
+A: ____ míngzi?
+B: Wǒ jiào Zhāng Dōng.
+A: ____ ?
+B: Wǒ shì Zhōngguó rén. Nǐ shì nǎ guó rén?
+A: Wǒ shì ____ rén.
+B: ____ ?
+A: Wǒ xuéxí Hànyǔ.
+A: ____ ?
+B: Fāyīn bú tài nán, Hànzì hěn nán.
+(2) A: Zhè shì shénme?
+B: ____ 。
+A: ____ shū?
+B: Zhè shì Zhōngwén shū.
+A: ____ ?
+B: Zhè shì lǎoshī de shū.
+(3) A: ____ ?
+B: Nà shì zázhì.
+A: ____ zázhì?
+B: Nà shì Yīngwén zázhì.
+A: ____ zázhì?
+B: Nà shì wǒ de zázhì.
+== ex|BT4 Bài tập thay thế|53–54
+(1) A: Nǐ shì nǎ guó rén?
+B: Wǒ shì Zhōngguó rén.
+> Měiguó · Hánguó · Yīngguó · Déguó · Rìběn · Fǎguó
+(2) A: Nǐ xuéxí shénme?
+B: Wǒ xuéxí Hànyǔ.
+> Yīngyǔ · Éyǔ · Fǎyǔ · Déyǔ · Hányǔ · Rìyǔ
+(3) A: Zhè shì shénme shū?
+B: Zhè shì Yīngwén zázhì.
+> Déwén · Fǎwén · Zhōngwén · Éwén · Hánwén · Rìwén
+(4) A: Nà shì shéi de shū?
+B: Nà shì Wáng lǎoshī de shū.
+> tā · Zhāng lǎoshī · wǒ péngyou
+@4
+== ex|BT5 Diễn đạt thành đoạn|54
+我叫 ____ 。 ____ 国人。我学习汉语。汉语的发音不太难，汉字很难。他叫张东，是中国人，他学习英语。
+== write|BT6 Tập viết|55
+人问叫名字国中文习发音朋友书

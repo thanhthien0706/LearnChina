@@ -1,0 +1,162 @@
+# 11|我们都是留学生|Chúng tôi đều là lưu học sinh|86–97
+@1
+== dialog|(一) 这位是王教授|86
+秘书|我先介绍一下儿，这位是王教授。|Wǒ xiān jièshào yíxiàr, zhè wèi shì Wáng jiàoshòu.|Trước tiên tôi xin giới thiệu một chút, vị này là giáo sư Vương.
+秘书|这是马校长。|Zhè shì Mǎ xiàozhǎng.|Đây là hiệu trưởng Mã.
+校长|欢迎您，王教授。|Huānyíng nín, Wáng jiàoshòu.|Hoan nghênh ngài, giáo sư Vương.
+王教授|谢谢！|Xièxie!|Cảm ơn!
+== dialog|(二) 我们都是留学生|86–87
+田芳|你是留学生吗？|Nǐ shì liúxuéshēng ma?|Bạn là lưu học sinh phải không?
+罗兰|是。|Shì.|Phải.
+田芳|她也是留学生吗？|Tā yě shì liúxuéshēng ma?|Cô ấy cũng là lưu học sinh à?
+罗兰|她也是留学生。我们都是留学生。|Tā yě shì liúxuéshēng. Wǒmen dōu shì liúxuéshēng.|Cô ấy cũng là lưu học sinh. Chúng tôi đều là lưu học sinh.
+田芳|他们俩也都是留学生吗？|Tāmen liǎ yě dōu shì liúxuéshēng ma?|Hai người họ cũng đều là lưu học sinh à?
+罗兰|不，他们俩不是留学生。他们都是中国学生。|Bù, tāmen liǎ bú shì liúxuéshēng. Tāmen dōu shì Zhōngguó xuésheng.|Không, hai người họ không phải lưu học sinh. Họ đều là học sinh Trung Quốc.
+== dialog|(三) 你也是中国人吗|87
+爱德华|他是中国人吗？|Tā shì Zhōngguó rén ma?|Anh ấy là người Trung Quốc phải không?
+李昌浩|是。|Shì.|Phải.
+爱德华|你也是中国人吗？|Nǐ yě shì Zhōngguó rén ma?|Bạn cũng là người Trung Quốc à?
+李昌浩|不是。我是韩国人。|Bú shì. Wǒ shì Hánguó rén.|Không phải. Tôi là người Hàn Quốc.
+爱德华|对不起。|Duìbuqǐ.|Xin lỗi.
+李昌浩|没什么。|Méi shénme.|Không có gì.
+== vocab|Từ mới|88
+秘书|mìshū|名|thư ký
+先|xiān|副|trước, trước tiên
+介绍|jièshào|动|giới thiệu
+一下儿|yíxiàr|数量|một chút, một tí
+位|wèi|量|vị (chỉ người)
+教授|jiàoshòu|名|giáo sư
+校长|xiàozhǎng|名|hiệu trưởng
+欢迎|huānyíng|动|hoan nghênh
+留学生|liúxuéshēng|名|lưu học sinh
+留学|liúxué|动|lưu học
+也|yě|副|cũng
+我们|wǒmen|代|chúng tôi
+你们|nǐmen|代|các bạn, các anh, các chị
+他们|tāmen|代|họ, các cô ấy
+都|dōu|副|đều
+俩|liǎ|数|hai
+学生|xuésheng|名|học sinh
+没什么|méi shénme||không có gì
+马|Mǎ|专名|họ Mã
+田芳|Tián Fāng|专名|Điền Phương
+罗兰|Luólán|专名|Lạc Lan (Roland)
+爱德华|Àidéhuá|专名|Ái Đức Hoa (Edward)
+== note|我先介绍一下儿|89
+Nghĩa là "Trước tiên tôi xin giới thiệu...".
+@2
+== note|Câu hỏi với ……吗?|89
+Cuối câu trần thuật thêm trợ từ ngữ khí 吗 tạo thành câu hỏi có – không.
+你是中国人吗？— 是。(我是中国人。)
+你是老师吗？— 不是。我是学生。
+他们都是留学生吗？— 他们都是留学生。
+== note|Trạng ngữ|89
+Thành phần bổ nghĩa đứng trước động từ và hình dung từ gọi là trạng ngữ. Phó từ, hình dung từ... đều có thể làm trạng ngữ.
+(1) 爸爸妈妈都很好。(2) 汉字很难。(3) 语法不太难。
+== note|Phó từ 也 và 都|89–90
+也, 都 đứng trước động từ hoặc hình dung từ, làm trạng ngữ.
+(麦克是留学生，) 玛丽也是留学生。 (田芳不是留学生，) 张东也不是留学生。 Không nói: *也玛丽是留学生。
+他们都是留学生。 Không nói: *都他们是留学生。
+== note|Trọng âm câu (1)|90–91
+Câu chủ – vị đơn giản: nhấn vị ngữ (我'吃。爸爸'很忙。). Chủ ngữ là đại từ nghi vấn thì nhấn đại từ ('谁去？'哪儿是邮局？).
+Câu có tân ngữ: nhấn tân ngữ (我学习'汉语。他买'苹果。).
+Câu có định ngữ, trạng ngữ: thường nhấn định ngữ, trạng ngữ (我是'中国人。他'也是留学生。). "一" + lượng từ làm định ngữ thì không nhấn (我吃一个'包子。).
+== note|Ngữ điệu (1)|91
+Có hai loại: lên giọng và xuống giọng, thể hiện ở âm tiết cuối cùng đọc nhấn mạnh. Thông thường câu nghi vấn lên giọng (你是留学生吗？↗), câu trần thuật xuống giọng (我是留学生。↘).
+== drill|BT1(1) Phân biệt âm, thanh điệu|92
+tāmen / dà mén / jiàoshòu / jiāo shū
+dàifu / tàidu / hùshi / hūshì
+jīnglǐ / jīnglì / lǜshī / lìshǐ
+== drill|BT1(2) Đọc liền nhiều âm tiết|92
+fúwùyuán / shòupiàoyuán
+shòuhuòyuán / lièchēyuán
+gōngchéngshī / shèyǐngshī
+shèjìshī / jiànzhùshī
+Zhōngwén ruǎnjiàn / Hàn-Yīng cídiǎn
+xuésheng shítáng / xīnhuá shūdiàn
+gǎigé kāifàng / fánróng fùqiáng
+rénmín xìngfú / měihǎo lǐxiǎng
+shānmíng shuǐxiù / fēngjǐng měilì
+bǎohù huánjìng / fāzhǎn jīngjì
+liǎojiě Zhōngguó / xuéxí Hànyǔ
+== drill|BT2 Nhận chữ và đọc|92
+不是 / 不去 / 不好 / 不难
+也是 / 也去 / 也买 / 也要
+都是 / 都去 / 都要 / 都吃
+先去 / 先吃 / 先买 / 先介绍
+也是留学生 / 都是老师 / 都是朋友 / 都是学生
+@3
+== vocab|Từ bổ sung|93
+大夫|dàifu|名|bác sĩ
+护士|hùshi|名|hộ lý
+经理|jīnglǐ|名|giám đốc
+律师|lǜshī|名|luật sư
+记者|jìzhě|名|nhà báo
+== ex|BT3 Bài tập thay thế|93–94
+(1) A：你是留学生吗？
+B：是。(我是留学生。)
+> 老师 · 校长 · 教授 · 经理 · 护士 · 律师
+(2) A：她也是留学生吗？
+B：她也是留学生。他们都是留学生。
+> 老师 · 护士 · 学生 · 教授 · 大夫 · 营业员
+(3) A：她是老师吗？
+B：不是。(他不是老师。)
+> 教授 · 校长 · 经理 · 记者 · 秘书 · 律师
+(4) A：你也是中国人吗？
+B：不是。(我不是中国人。)
+> 美国 · 法国 · 韩国 · 德国 · 日本 · 意大利
+== ex|BT4 Trả lời câu hỏi|94
+例 — A：你是中国人吗？ B：不是，我是韩国人。
+(1) 你是美国人吗？ ____ ， ____ 。
+(2) 你是老师吗？ ____ ， ____ 。
+(3) 田芳是留学生吗？ ____ ， ____ 。
+(4) 你学习英语吗？ ____ ， ____ 。
+(5) 你们的老师是王老师吗？ ____ ， ____ 。
+== ex|BT5 Hoàn thành hội thoại|94–95
+例 — A：你是老师吗？ B：是。 A：他也是老师吗？ B：他也是老师。
+(1) A：他是教授吗？
+B： ____ 。
+A： ____ ？
+B：她也是教授。
+(2) A：麦克是留学生吗？
+B： ____ 。
+A： ____ ？
+B：玛丽也是留学生。
+(3) A：田芳是中国学生吗？
+B： ____ 。
+A： ____ ？
+B：张东也是中国学生。
+(4) A：你爸爸是大夫吗？
+B： ____ 。
+A： ____ ？
+B：我妈妈也是大夫。
+(5) A：她们是老师吗？
+B： ____ 。
+A： ____ ？
+B：我们也是老师。
+(6) A：你朋友是律师吗？
+B： ____ 。
+A： ____ ？
+B：我也是律师。
+@4
+== ex|BT6 Dùng 都 viết lại câu|95–96
+例：他是留学生，我也是留学生。→ 我们都是留学生。
+(1) 麦克是留学生，玛丽也是留学生。 → ____
+(2) 张东是中国人，田芳也是中国人。 → ____
+(3) 你是老师，他也是老师。 → ____
+(4) 爸爸是大夫，妈妈也是大夫。 → ____
+(5) 他是教授，她也是教授。 → ____
+(6) 他是律师，他朋友也是律师。 → ____
+== ex|BT7 Diễn đạt thành đoạn|96
+你们好！我先介绍一下儿，我叫 ____ ， ____ 人，是留学生。这位是 ____ ，她不是 ____ 人，她是 ____ 国人。她也是留学生，我们都学习汉语。
+这两位是中国人，他叫张东，她叫田芳，他们都学习英语，我们都是好朋友。
+== ex|BT8 Sắp xếp từ thành câu|96
+例：留学生 他们 是 都 → 他们都是留学生。
+(1) 是 · 我 · 不 · 日本 · 人 → ____
+(2) 吗 · 老师 · 是 · 你 · 也 → ____
+(3) 是 · 校长 · 他 · 吗 → ____
+(4) 也 · 学生 · 她 · 是 · 中国 → ____
+(5) 都 · 不 · 我们 · 留学生 · 是 → ____
+(6) 大夫 · 我爸爸 · 都 · 妈妈 · 是 → ____
+== write|BT9 Tập viết|97
+先介绍留也和们长起没系

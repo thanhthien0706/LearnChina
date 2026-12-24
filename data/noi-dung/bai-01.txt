@@ -1,0 +1,122 @@
+# 1|你好|Xin chào|1–12
+@1,4
+== dialog|Bài khóa|1
+A|你好！|Nǐ hǎo!|Chào bạn!
+B|你好！|Nǐ hǎo!|Chào bạn!
+== vocab|Từ mới|1–2
+你|nǐ|代|anh, chị, bạn, ông, bà...
+好|hǎo|形|tốt, đẹp, hay, ngon...
+你好|nǐ hǎo||xin chào
+一|yī|数|một
+五|wǔ|数|năm
+八|bā|数|tám
+大|dà|形|to, lớn
+不|bù|副|không, chẳng
+口|kǒu|名、量|miệng, nhân khẩu
+白|bái|形|trắng
+女|nǚ|形|nữ, phụ nữ
+马|mǎ|名|con ngựa
+@1
+== note|Cấu tạo âm tiết|3
+Phần lớn âm tiết trong tiếng Hán do thanh mẫu, vận mẫu và thanh điệu tạo thành. Ví dụ: bà, mā, hǎo đều là âm tiết.
+Phụ âm mở đầu của âm tiết gọi là thanh mẫu (b, m, h). Phần còn lại là vận mẫu (à, ā, ǎo).
+Tiếng phổ thông Hán ngữ hiện đại có hơn 400 âm tiết.
+== note|Thanh điệu|3, 8–9
+Thanh 1 (55): ā ī ū · Thanh 2 (35): á í ú · Thanh 3 (214): ǎ ǐ ǔ · Thanh 4 (51): à ì ù
+Thanh điệu khác nhau thì ý nghĩa biểu đạt cũng khác nhau.
+Kí hiệu thanh điệu viết trên nguyên âm chính. Khi i mang thanh điệu phải bỏ dấu chấm: nǐ, bǐ. Khi vận mẫu có hai nguyên âm trở lên, viết trên nguyên âm có độ mở miệng lớn nhất: hǎo, mèi, lóu.
+== drill|Ví dụ 4 thanh|8
+bā / bá / bǎ / bà
+mā / má / mǎ / mà
+yī / yí / yǐ / yì
+== note|Thanh mẫu b p m f|3–4
+b: âm 2 môi tắc, trong, không bật hơi. Hai môi khép chặt, khoang miệng chứa đầy hơi, hai môi bật mở nhanh khiến luồng hơi bật ra ngoài. Dây thanh không rung.
+p: vị trí giống b, luồng hơi bị lực ép đẩy ra ngoài ("bật hơi"). Dây thanh không rung.
+m: âm 2 môi mũi, không bật hơi. Hai môi khép, ngạc mềm và lưỡi con hạ xuống, luồng khí theo khoang mũi ra ngoài. Dây thanh rung.
+f: âm môi răng, xát trong. Răng trên tiếp xúc với môi dưới, luồng hơi ma sát thoát ra ngoài. Dây thanh không rung.
+== drill|BT1 Thanh điệu|10
+yī / yí / yǐ / yì / yī
+wū / wú / wǔ / wù / wǔ
+yū / yú / yǔ / yù / yú
+bā / bá / bǎ / bà / bā
+dā / dá / dǎ / dà / dà
+bū / bú / bǔ / bù / bù
+nǖ / nǘ / nǚ / nǜ / nǚ
+kōu / kóu / kǒu / kòu / kǒu
+bāi / bái / bǎi / bài / bái
+hēi / héi / hěi / hèi / hēi
+mā / má / mǎ / mà / mǎ
+nī / ní / nǐ / nì / nǐ
+hāo / háo / hǎo / hào / hǎo
+@2
+== note|Thanh mẫu d t n l g k h|5–6
+d: âm đầu lưỡi, tắc trong, không bật hơi. Đầu lưỡi chạm chân răng trên, trữ hơi rồi hạ đầu lưỡi thật nhanh. Dây thanh không rung.
+t: vị trí giống d, cần đẩy mạnh hơi ra. Dây thanh không rung.
+n: âm đầu lưỡi, mũi. Đầu lưỡi chạm lợi trên, ngạc mềm và lưỡi con hạ xuống, khoang mũi mở. Dây thanh rung.
+l: âm bên, đầu lưỡi chạm lợi trên, lùi về sau hơn n, hơi ra theo hai bên đầu lưỡi. Dây thanh rung.
+g: âm cuống lưỡi, trong tắc, không bật hơi. Cuống lưỡi nâng sát ngạc mềm, hạ nhanh để hơi bật ra. Dây thanh không rung.
+k: cấu âm giống g, cần đưa hơi mạnh. Dây thanh không rung.
+h: âm cuống lưỡi, xát trong. Cuống lưỡi tiếp cận ngạc mềm, hơi ma sát đi ra. Dây thanh không rung.
+== note|Vận mẫu đơn a o e i u ü|6–7
+a: miệng mở rộng, lưỡi ở vị trí thấp nhất, môi không tròn.
+o: độ mở miệng vừa phải, lưỡi hơi cao, lùi về sau, môi tròn.
+e: độ mở miệng vừa phải, lưỡi hơi cao, lùi về sau, môi không tròn.
+i: miệng hé, môi dẹt, lưỡi ở vị trí cao, tiến về phía trước.
+u: miệng hé, môi tròn, lưỡi ở vị trí cao, nghiêng về sau.
+ü: vị trí lưỡi giống i, nhưng cần môi tròn, độ mở gần giống u.
+== table|Bảng ghép âm|2–3
+a o e i u ü ai ei ao ou
+b: ba bo - bi bu - bai bei bao -
+p: pa po - pi pu - pai pei pao pou
+m: ma mo me mi mu - mai mei mao mou
+f: fa fo - - fu - - fei - fou
+d: da - de di du - dai dei dao dou
+t: ta - te ti tu - tai - tao tou
+n: na - ne ni nu nü nai nei nao nou
+l: la - le li lu lü lai lei lao lou
+g: ga - ge - gu - gai gei gao gou
+k: ka - ke - ku - kai kei kao kou
+h: ha - he - hu - hai hei hao hou
+-: - - - yi wu yu - - - -
+== drill|BT3(1) Phân biệt thanh mẫu|10
+ba / pa / da / ta / ga / ka
+bu / pu / du / tu / gu / ku
+bai / pai / dai / tai / gai / kai
+bao / pao / dou / tou / gao / kao
+@3
+== note|Vận mẫu ghép ai ei ao ou|7–8
+Vì có i nên a trong ai đọc là [a], lưỡi hơi lệch về phía trước so với [A]. e trong ei đọc thành [e]. Vì có o nên a trong ao đọc thành [ɑ].
+== note|Quy tắc viết|8
+i, u, ü có thể tự thành âm tiết, khi đó lần lượt viết thành yi, wu, yu.
+== note|Biến điệu thanh 3|9
+Khi hai âm tiết mang thanh 3 liền nhau, thanh 3 thứ nhất đọc thành thanh 2. Ví dụ: nǐ hǎo → ní hǎo.
+== drill|BT2 Biến điệu|10
+nǐ hǎo / měihǎo / wǔ bǎi / Běihǎi
+gěi nǐ / yǔfǎ / kěyǐ / fǔdǎo
+== drill|BT3(2) Phân biệt vận mẫu|11
+ba / bo / he / fo
+pa / po / ne / mo
+ma / mo / de / bo
+fa / fo / ke / po
+bai / bei / pao / pou
+mai / mei / hao / hou
+gai / gei / kao / kou
+hai / hei / gao / gou
+== drill|BT3(3) Phân biệt âm, thanh điệu|11
+bā / pà / dà / tā / hé / fó / gē / kè
+bǐ / pí / dé / tè / hòu / fǒu / gū / kǔ
+bù / pù / dì / tì / hēi / fēi / gǎi / kǎi
+bái / pái / dú / tú / hù / fù / gěi / děi
+běi / péi / dài / tài / hā / fā / gǒu / kǒu
+== drill|BT4 Nhận mặt chữ và đọc|11
+yī hào / bā hào / nǐ hǎo / bù hǎo
+dà mǎ / bái mǎ / dìtú / yìtú
+dàitóu / tái tóu / dà lóu / tǎlóu
+kèfú / kèkǔ / dà yú / dà yǔ
+yǔfǎ / lǐ fà / měihǎo / méi lái
+一 / 五 / 八 / 不 / 口 / 白 / 马 / 大 / 女 / 你 / 好
+@4
+== note|Âm tiết và chữ Hán|9
+Chữ Hán là hình thức văn tự của tiếng Hán, mỗi âm tiết có thể được viết bởi một hoặc nhiều chữ Hán: bā 八, bá 拔, bǎ 靶, bà 爸; mā 妈, má 麻, mǎ 马, mà 骂; yī 一, yí 移, yǐ 椅, yì 亿.
+== write|BT5 Tập viết|12
+一八五不大口白女你好马

@@ -1,0 +1,154 @@
+# 14|你的车是新的还是旧的|Xe của bạn mới hay cũ|124–136
+@1
+== dialog|(一) 您身体好吗|124–125
+关经理|王老师，好久不见了。|Wáng lǎoshī, hǎojiǔ bú jiàn le.|Thầy Vương, lâu quá không gặp.
+王老师|啊！关经理，欢迎，欢迎！|À! Guān jīnglǐ, huānyíng, huānyíng!|A! Giám đốc Quan, hoan nghênh, hoan nghênh!
+关经理|您身体好吗？|Nín shēntǐ hǎo ma?|Thầy có khỏe không ạ?
+王老师|很好。您身体怎么样？|Hěn hǎo. Nín shēntǐ zěnmeyàng?|Rất khỏe. Sức khỏe anh thế nào?
+关经理|马马虎虎。|Mǎmahūhū.|Cũng tàm tạm.
+王老师|最近工作忙不忙？|Zuìjìn gōngzuò máng bu máng?|Dạo này công việc có bận không?
+关经理|不太忙，您呢？|Bú tài máng, nín ne?|Không bận lắm, còn thầy?
+王老师|刚开学，有点儿忙。喝点儿什么？茶还是咖啡？|Gāng kāi xué, yǒudiǎnr máng. Hē diǎnr shénme? Chá háishi kāfēi?|Vừa khai giảng, hơi bận. Uống chút gì nhé? Trà hay cà phê?
+关经理|喝杯茶吧！|Hē bēi chá ba!|Cho tôi chén trà đi!
+== dialog|(二) 你的自行车是新的还是旧的|125–126
+田芳|我的车呢？|Wǒ de chē ne?|Xe của mình đâu rồi?
+张东|你的车是什么颜色的？|Nǐ de chē shì shénme yánsè de?|Xe của bạn màu gì?
+田芳|蓝的。|Lán de.|Màu xanh lam.
+张东|是新的还是旧的？|Shì xīn de háishi jiù de?|Mới hay cũ?
+田芳|新的。|Xīn de.|Mới.
+张东|那辆蓝的是不是你的？|Nà liàng lán de shì bu shì nǐ de?|Chiếc màu xanh kia có phải của bạn không?
+田芳|哪辆？|Nǎ liàng?|Chiếc nào?
+张东|那辆。|Nà liàng.|Chiếc kia.
+田芳|不是。……啊，我的车在那儿呢。|Bú shì. …… À, wǒ de chē zài nàr ne.|Không phải. …… A, xe của mình ở đằng kia rồi.
+== vocab|Từ mới|126–127
+经理|jīnglǐ|名|giám đốc
+好久|hǎojiǔ|名|đã lâu, rất lâu rồi
+马马虎虎|mǎmahūhū|形|tạm, bình thường
+最近|zuìjìn|名|gần đây, sắp tới
+刚|gāng|副|vừa, mới
+开学|kāi xué||khai giảng
+开|kāi|动|bắt đầu, mở
+有点儿|yǒudiǎnr||một chút, hơi
+点儿|diǎnr|量|một chút
+还是|háishi|连|hay là
+咖啡|kāfēi|名|cà phê
+杯|bēi|名|cốc
+车|chē|名|xe
+自行车|zìxíngchē|名|xe đạp
+汽车|qìchē|名|xe ô tô
+摩托车|mótuōchē|名|xe máy
+出租车|chūzūchē|名|xe taxi
+颜色|yánsè|名|màu sắc
+蓝|lán|形|màu xanh lam
+辆|liàng|量|chiếc (xe)
+啊|à|叹|thán từ: chợt hiểu ra
+关|Guān|专名|họ Quan
+== note|有(一)点儿; 啊, 在那儿呢|127
+有(一)点儿 biểu thị chút ít (thường dùng cho việc không vừa ý): 我最近有(一)点儿忙。这个箱子有(一)点儿大。
+啊 đọc thanh 4 có nghĩa "đã hiểu ra", "đã biết": 啊，知道了。
+呢 dùng ở cuối câu trần thuật biểu thị sự xác nhận.
+@2
+== note|Câu vị ngữ chủ vị (1)|128
+Cụm chủ – vị làm vị ngữ, nói rõ hoặc miêu tả chủ ngữ: 你身体怎么样？— 我身体很好。她工作忙不忙？— 她工作不忙。
+== note|Câu hỏi lựa chọn ……还是……?|128–129
+Khi có hai khả năng trở lên: 你的车是新的还是旧的？— 我的车是新的。你今天去还是明天去？— 我明天去。你喝点儿什么，茶还是咖啡？— 喝点儿茶吧。
+== note|Câu hỏi tỉnh lược ……呢?|129
+1. Không có ngữ cảnh thì hỏi địa điểm: 我的书呢？(= 我的书在哪儿？)
+2. Có ngữ cảnh thì nghĩa theo câu trước: 这是谁的包？— 我的。— 那个呢？ / 我是英国人。你呢？ / 不太忙，您呢？
+== note|Ngữ điệu câu lựa chọn và câu tỉnh lược|129–130
+Câu lựa chọn: ngữ điệu khá cao, tốc độ chậm; nhấn phần lựa chọn, 还是 đọc nhẹ; trước 还是 lên giọng, sau xuống giọng: 你的车是'新的还是'旧的？
+Câu tỉnh lược với 呢: nhấn từ đơn âm tiết trước 呢, cuối câu xuống giọng: '笔呢？ 我去银行，'你呢？
+== drill|BT1(1) Phân biệt âm, thanh điệu|130
+gōngzuò / dòngzuò / qìchē / qí chē
+háishi / háizi / zuìjìn / shuǐjīn
+yánsè / yǎnsè / huòzhě / huǒchē
+== drill|BT1(2) Đọc liền nhiều âm tiết|130
+zìxíngchē / chūzūchē / jípǔchē / mótuōchē
+gōnggòng qìchē / wúguǐ diànchē / qīngguǐ diànchē
+== drill|BT1(3) Đọc cụm từ|130–131
+新书 / 新车 / 新词典 / 新地图 / 新毛衣 / 新雨伞
+旧书 / 旧车 / 旧词典 / 旧地图 / 旧毛衣 / 旧雨伞
+有点儿大 / 有点儿小 / 有点儿重 / 有点儿轻
+有点儿贵 / 有点儿难 / 有点儿多 / 有点儿少
+@3
+== vocab|Từ bổ sung|131
+累|lèi|形|mệt
+困|kùn|形|buồn ngủ
+饿|è|形|đói
+冷|lěng|形|lạnh
+渴|kě|形|khát nước
+衬衣|chènyī|名|áo sơ mi
+毛衣|máoyī|名|áo len
+黄|huáng|形|màu vàng
+灰|huī|形|màu xám
+绿|lǜ|形|màu xanh
+照相机|zhàoxiàngjī|名|máy ảnh
+== ex|BT2 Bài tập thay thế|131–132
+(1) A：你身体怎么样？
+B：很好。(我身体很好。)
+> 她 · 爸爸 · 妈妈 · 王老师 · 你妈妈 · 我朋友
+(2) A：忙不忙？
+B：很忙。(我很忙。)
+> 累 · 困 · 饿 · 冷 · 渴
+(3) A：你的自行车是什么颜色的？
+B：蓝的。(我的自行车是蓝的。)
+> 衬衣 / 白 · 毛衣 / 红 · 包 / 灰 · 雨伞 / 黄 · 箱子 / 绿 · 鞋 / 黑
+(4) A：你的车是新的还是旧的？
+B：新的。(我的车是新的。)
+> 包 · 词典 · 箱子 · 本子 · 照相机 · 书
+(5) A：你喝茶还是喝咖啡？
+B：咖啡。
+> 吃米饭 / 吃馒头 · 喝啤酒 / 喝水 · 去邮局 / 去银行 · 买苹果 / 买橘子 · 买杂志 / 买报纸
+== ex|BT3 Đặt câu hỏi với 还是|133
+例：你买苹果还是买橘子？
+(1) 去银行 / 去邮局 → ____
+(2) 蓝自行车 / 黑自行车 → ____
+(3) 喝水 / 喝啤酒 → ____
+(4) 学习英语 / 学习法语 → ____
+(5) 是学生 / 是老师 → ____
+(6) 新照相机 / 旧照相机 → ____
+== ex|BT3 Đặt câu hỏi với ……呢|133–134
+例 — A：我喝茶，你呢？ B：我也喝茶。
+(1) A：麦克是美国人， ____ ？
+B：玛丽是英国人。
+(2) A：这是我的词典， ____ ？
+B：我的在这儿呢。
+(3) A：田芳学习英语， ____ ？
+B：张东也学习英语。
+(4) A：我骑车去学校， ____ ？
+B：我也骑车去。
+(5) A：这些是中药， ____ ？
+B：那些是酒。
+(6) A：我的车是蓝的。 ____ ？
+B：黑的。
+@4
+== ex|BT4 Sắp xếp thành câu|134
+例：他 日本 是 韩国 学生 还是 → 他是日本学生还是韩国学生？
+(1) 你的 · 蓝的 · 车 · 是还是 · 红的 → ____
+(2) 这辆 · 车 · 是 · 还是 · 你的 · 田芳的 → ____
+(3) 张东 · 日语 · 英语 · 学习 · 还是 → ____
+(4) 还是 · 他的 · 自行车 · 旧的 · 新的 · 是 → ____
+(5) 你 · 喝 · 茶 · 咖啡 · 喝 · 还是 → ____
+== ex|BT5 Luyện tập theo câu mẫu|134–135
+例：这是我的箱子。→ 这个箱子是我的。
+(1) 这是一件红毛衣。 → ____
+(2) 这是王老师的书。 → ____
+(3) 这是一本法文词典。 → ____
+(4) 这是一辆新车。 → ____
+(5) 那是田芳的手机。 → ____
+(6) 这是一个旧照相机。 → ____
+== ex|BT6 Diễn đạt thành đoạn|135
+(1) 教学楼前边的自行车很多。田芳下课后要找自己的自行车。田芳的自行车是新的。张东问她，你的自行车是什么颜色的？田芳说是蓝的。张东说，那辆蓝车是不是你的？田芳说，我的自行车是新的，不是旧的，那辆不是我的。忽然，田芳看见了自己的自行车，她说，啊，我的自行车在那儿呢。
+(2) 我也有一辆自行车，但不是蓝的，是黑的。我的车不新，是一辆旧车。它不是我买的，是一个朋友送的。这辆车不好看，但是很轻，很好骑，我每天骑车来学校。
+== vocab|Từ bổ sung (đoạn văn)|135
+忽然|hūrán|副|đột nhiên
+看见|kànjiàn|动|nhìn thấy
+它|tā|代|nó
+送|sòng|动|tặng
+好看|hǎokàn|形|đẹp, ưa nhìn
+好骑|hǎo qí|形|dễ đi (xe)
+骑|qí|动|đi xe, cưỡi
+每天|měi tiān|名|hàng ngày
+来|lái|动|đến
+== write|BT7 Tập viết|136
+刚近欢迎开点儿喝自车色蓝

@@ -1,0 +1,139 @@
+# 3|明天见|Ngày mai gặp lại|19–27
+@1
+== dialog|(一) 学汉语|19
+A|你学英语吗？|Nǐ xué Yīngyǔ ma?|Bạn học tiếng Anh à?
+B|不，学汉语。|Bù, xué Hànyǔ.|Không, (tôi) học tiếng Hán.
+A|去北京吗？|Qù Běijīng ma?|Đi Bắc Kinh à?
+B|对。|Duì.|Đúng.
+== dialog|(二) 明天见|19–20
+A|你去邮局寄信吗？|Nǐ qù yóujú jì xìn ma?|Bạn đi bưu điện gửi thư à?
+B|不去。去银行取钱。|Bú qù. Qù yínháng qǔ qián.|Không. Đi ngân hàng rút tiền.
+A|明天见！|Míngtiān jiàn!|Mai gặp lại!
+B|明天见！|Míngtiān jiàn!|Mai gặp lại!
+== vocab|Từ mới|20–21
+学|xué|动|học
+英语|Yīngyǔ|名|tiếng Anh
+对|duì|形|đúng, được, chắc rồi
+明天|míngtiān|名|ngày mai
+见|jiàn|动|gặp, thấy
+去|qù|动|đi, đến
+邮局|yóujú|名|bưu điện
+寄|jì|动|gửi
+信|xìn|名|thư
+银行|yínháng|名|ngân hàng
+取|qǔ|动|rút, cử, nhấc
+钱|qián|名|tiền
+六|liù|数|sáu
+七|qī|数|bảy
+九|jiǔ|数|chín
+北京|Běijīng|专名|Bắc Kinh, thủ đô của Trung Quốc
+== vocab|Tên ngoại ngữ (kèm từ số 2)|20
+阿拉伯语|Ālābóyǔ|名|tiếng Ả Rập
+德语|Déyǔ|名|tiếng Đức
+俄语|Éyǔ|名|tiếng Nga
+法语|Fǎyǔ|名|tiếng Pháp
+韩国语|Hánguóyǔ|名|tiếng Hàn quốc
+日语|Rìyǔ|名|tiếng Nhật
+西班牙语|Xībānyáyǔ|名|tiếng Tây Ban Nha
+@2
+== note|Thanh mẫu j q x|22–23
+j: âm mặt lưỡi, không bật hơi, xát tắc trong. Mặt lưỡi áp sát ngạc cứng, đầu lưỡi hạ xuống mặt sau răng dưới. Dây thanh không rung.
+q: vị trí giống j, cần bật hơi mạnh ra ngoài.
+x: âm mặt lưỡi, xát trong. Mặt lưỡi trên gần ngạc cứng, hơi ma sát ra ngoài. Dây thanh không rung.
+== table|Ghép vần i-|21
+i ia ie iao iu ian in iang ing iong
+j: ji jia jie jiao jiu jian jin jiang jing jiong
+q: qi qia qie qiao qiu qian qin qiang qing qiong
+x: xi xia xie xiao xiu xian xin xiang xing xiong
+b: bi - bie biao - bian bin - bing -
+p: pi - pie piao - pian pin - ping -
+m: mi - mie miao - mian min - ming -
+d: di - die diao diu dian - - ding -
+t: ti - tie tiao - tian - - ting -
+n: ni - nie niao niu nian nin niang ning -
+l: li lia lie liao liu lian lin liang ling -
+-: yi ya ye yao you yan yin yang ying yong
+== table|Ghép vần ü-|22
+ü üe üan ün
+n: nü nüe - -
+l: lü lüe - -
+j: ju jue juan jun
+q: qu que quan qun
+x: xu xue xuan xun
+-: yu yue yuan yun
+== note|Quy tắc viết|23–24
+Đầu âm tiết là i thì viết thành y: ia→ya, ie→ye, iao→yao, iou→you, ian→yan, in→yin, iang→yang, ing→ying, iong→yong.
+Đầu âm tiết là ü thì thêm y và bỏ hai chấm: üe→yue, üan→yuan, ün→yun.
+ü, üe, üan, ün ghép với j, q, x thì bỏ hai chấm: ju, que, xuan...
+ü ghép với n, l vẫn viết ü: lǚ, nǚ.
+Trước iou có thanh mẫu thì viết thành iu: liù.
+@3
+== note|Biến điệu của 不|24
+Thanh cơ bản của 不 là thanh 4, nhưng đứng trước âm tiết thanh 4 thì đọc thành thanh 2: bù hē, bù nán, bù hǎo, bú qù, bù gāo, bù lái, bù xiǎo, bú xiè.
+== drill|BT1 Thanh điệu|24
+xuē / xué / xuě / xuè / xué / 学
+qū / qú / qǔ / qù / qù / 去
+jū / jú / jǔ / jù / jú / 局
+qū / qú / qǔ / qù / qǔ / 取
+qiān / qián / qiǎn / qiàn / qián / 钱
+liū / liú / liǔ / liù / liù / 六
+qī / qí / qǐ / qì / qī / 七
+jiū / jiú / jiǔ / jiù / jiǔ / 九
+mīng / míng / mǐng / mìng / míng / 明
+tiān / tián / tiǎn / tiàn / tiān / 天
+jiān / jián / jiǎn / jiàn / jiàn / 见
+== drill|BT2 Biến điệu của 不|24–25
+bù hē / bù máng / bù hǎo / bú yào
+bù tīng / bù xué / bù dǒng / bú kàn
+bù bān / bù tián / bù jiǎng / bú niàn
+bù xīn / bù xíng / bù qǐng / bú jìn
+== drill|BT3 Phân biệt âm, thanh điệu|25
+jī / qī / xī / jū / qū / xū
+jiān / qiān / xiān / jiāng / qiāng / xiāng
+jīn / qīn / xīn / jīng / qīng / xīng
+jiàn / juàn / qián / quán / xiǎn / xuǎn
+jīn / jūn / qín / qún / xīn / xūn
+jí / jú / qǐ / qǔ / xī / xū
+jiā / xià / qīng / xīng / jiǎng / qiáng
+jiào / xiào / qiú / xiū / jiè / qiè
+jiě / xiě / qiáo / xiǎo / jǐng / qǐng
+jīqì / jǔqí / xiūxi / xiūlǐ
+jǔxíng / jùxíng / xūyào / xīyào
+nǔlì / lǚlì / qǔ qián / tíqián
+jīntiān / míngtiān / jīnnián / míngnián
+dōngbiān / xībiān / qiánbiān / hòubiān
+quánxiàn / quánmiàn / xīnxiān / xīnnián
+@4
+== drill|BT4(1) Nhận mặt chữ và đọc|25
+对 / 取 / 钱 / 去
+银行 / 邮局 / 明天 / 英语
+去邮局 / 去银行 / 去取钱 / 去寄信
+学英语 / 学汉语 / 去北京 / 明天见
+== ex|BT4(2)–(3) Đọc hội thoại|26
+A：你学英语吗？
+B：不，学汉语。
+A：去北京吗？
+B：对！
+A：你去邮局吗？
+B：不去，去银行取钱。
+A：明天见！
+B：明天见！
+== ex|BT5 Hoàn thành hội thoại|26
+(1) A: Nǐ xué Yīngyǔ ma?
+B: Bù, ____ .
+A: Qù Běijīng ma?
+B: ____ !
+(2) A: ____ ?
+B: Bù, xué Hànyǔ.
+A: ____ ?
+B: Duì.
+(3) A: Nǐ qù yóujú ma?
+B: ____ , qù ____ .
+B: ____ !
+A: Míngtiān jiàn!
+(4) A: ____ ?
+B: Bú qù. Qù yínháng.
+A: Míngtiān jiàn!
+B: ____ !
+== write|BT6 Tập viết|27
+六七九学去北京对明天见银行
