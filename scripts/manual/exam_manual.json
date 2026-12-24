@@ -1,0 +1,742 @@
+{
+ "_comment": "Reconstructed from 'Đề ôn tập HSK 1.pdf' (text layer scrambled for options). Correct answers are parsed from 'Đáp án.pdf' by extract_hsk1.py. needsReview=true for all.",
+ "mcq": [
+  [
+   "Từ \"学校\" (xuéxiào) dịch ra tiếng Việt nghĩa là:",
+   "",
+   [
+    "Bệnh viện",
+    "Nhà ở",
+    "Trường học",
+    "Công ty"
+   ]
+  ],
+  [
+   "Từ phiên âm \"yìdiǎnr\" tương ứng với chữ Hán nào?",
+   "",
+   [
+    "一下儿",
+    "一点儿",
+    "一些",
+    "一共"
+   ]
+  ],
+  [
+   "Số \"10\" trong tiếng Hán được viết là:",
+   "",
+   [
+    "一 (yī)",
+    "五 (wǔ)",
+    "八 (bā)",
+    "十 (shí)"
+   ]
+  ],
+  [
+   "Nghĩa của từ \"医生\" (yīshēng) là gì?",
+   "",
+   [
+    "Giáo viên",
+    "Học sinh",
+    "Bác sĩ",
+    "Đầu bếp"
+   ]
+  ],
+  [
+   "Từ nào sau đây chỉ phương hướng \"Phía trên\"?",
+   "",
+   [
+    "上 (shàng)",
+    "下 (xià)",
+    "前 (qián)",
+    "后 (hòu)"
+   ]
+  ],
+  [
+   "Điền lượng từ thích hợp: 一 ______ 学生。",
+   "",
+   [
+    "只 (zhī)",
+    "个 (gè)",
+    "本 (běn)",
+    "张 (zhāng)"
+   ]
+  ],
+  [
+   "我 ___ 是中国人，我是越南人。",
+   "Wǒ ___ shì Zhōngguórén, wǒ shì Yuènánrén.",
+   [
+    "没 (méi)",
+    "很 (hěn)",
+    "不 (bù)",
+    "也 (yě)"
+   ]
+  ],
+  [
+   "你叫___名字？",
+   "Nǐ jiào ___ míngzi?",
+   [
+    "几 (jǐ)",
+    "谁 (shéi)",
+    "哪儿 (nǎr)",
+    "什么 (shénme)"
+   ]
+  ],
+  [
+   "我家有五___人。",
+   "Wǒ jiā yǒu wǔ ___ rén.",
+   [
+    "口 (kǒu)",
+    "本 (běn)",
+    "杯 (bēi)",
+    "块 (kuài)"
+   ]
+  ],
+  [
+   "他早上七点___床。",
+   "Tā zǎoshang qī diǎn ___ chuáng.",
+   [
+    "起 (qǐ)",
+    "上 (shàng)",
+    "回 (huí)",
+    "下 (xià)"
+   ]
+  ],
+  [
+   "这本书是___的？是我的。",
+   "Zhè běn shū shì ___ de? Shì wǒ de.",
+   [
+    "哪 (nǎ)",
+    "什么 (shénme)",
+    "几 (jǐ)",
+    "谁 (shéi)"
+   ]
+  ],
+  [
+   "我们___去医院看朋友。",
+   "Wǒmen ___ qù yīyuàn kàn péngyou.",
+   [
+    "一起 (yìqǐ)",
+    "一点儿 (yìdiǎnr)",
+    "一些 (yìxiē)",
+    "一下 (yíxià)"
+   ]
+  ],
+  [
+   "你喝茶___喝水？",
+   "Nǐ hē chá ___ hē shuǐ?",
+   [
+    "都 (dōu)",
+    "也 (yě)",
+    "和 (hé)",
+    "还是 (háishi)"
+   ]
+  ],
+  [
+   "昨天我___去上班，我生病了。",
+   "Zuótiān wǒ ___ qù shàngbān, wǒ shēngbìng le.",
+   [
+    "不 (bù)",
+    "别 (bié)",
+    "很 (hěn)",
+    "没 (méi)"
+   ]
+  ],
+  [
+   "现在___点？——八点半。",
+   "Xiànzài ___ diǎn? —— Bā diǎn bàn.",
+   [
+    "多少 (duōshao)",
+    "几 (jǐ)",
+    "哪 (nǎ)",
+    "什么 (shénme)"
+   ]
+  ],
+  [
+   "他___打电话呢。",
+   "Tā ___ dǎ diànhuà ne.",
+   [
+    "正在 (zhèngzài)",
+    "马上 (mǎshàng)",
+    "都 (dōu)",
+    "一起 (yìqǐ)"
+   ]
+  ],
+  [
+   "我的手机___桌子上。",
+   "Wǒ de shǒujī ___ zhuōzi shàng.",
+   [
+    "有 (yǒu)",
+    "是 (shì)",
+    "在 (zài)",
+    "去 (qù)"
+   ]
+  ],
+  [
+   "你认识___个人吗？",
+   "Nǐ rènshi ___ ge rén ma?",
+   [
+    "哪 (nǎ)",
+    "什么 (shénme)",
+    "那 (nà)",
+    "谁 (shéi)"
+   ]
+  ],
+  [
+   "我___学习汉语，汉语很好玩儿。",
+   "Wǒ ___ xuéxí Hànyǔ, Hànyǔ hěn hǎowánr.",
+   [
+    "觉得 (juéde)",
+    "知道 (zhīdào)",
+    "喜欢 (xǐhuan)",
+    "认识 (rènshi)"
+   ]
+  ],
+  [
+   "他是我的同学，___是我的好朋友。",
+   "Tā shì wǒ de tóngxué, ___ shì wǒ de hǎo péngyou.",
+   [
+    "也 (yě)",
+    "都 (dōu)",
+    "还是 (háishi)",
+    "和 (hé)"
+   ]
+  ],
+  [
+   "今天太冷___！",
+   "Jīntiān tài lěng ___!",
+   [
+    "呢 (ne)",
+    "了 (le)",
+    "吗 (ma)",
+    "的 (de)"
+   ]
+  ],
+  [
+   "这本书多少___？三十块。",
+   "Zhè běn shū duōshao ___? Sānshí kuài.",
+   [
+    "岁 (suì)",
+    "本 (běn)",
+    "个 (gè)",
+    "钱 (qián)"
+   ]
+  ],
+  [
+   "Khi muốn hỏi giá cả, ta dùng cụm từ nào?",
+   "",
+   [
+    "怎么样 (zěnmeyàng)",
+    "多少钱 (duōshao qián)",
+    "为什么 (wèishénme)",
+    "什么名字 (shénme míngzi)"
+   ]
+  ],
+  [
+   "Điền vào chỗ trống: 昨天 ______ 下雨。",
+   "",
+   [
+    "会 (huì)",
+    "没有 (méiyǒu)",
+    "太 (tài)",
+    "很 (hěn)"
+   ]
+  ],
+  [
+   "Nghĩa của câu \"你会开车吗？\" là:",
+   "",
+   [
+    "Bạn thích xe không?",
+    "Bạn biết lái xe không?",
+    "Bạn có xe không?",
+    "Xe của bạn đâu rồi?"
+   ]
+  ],
+  [
+   "Chọn chữ Hán đúng cho phiên âm \"tiānqì\":",
+   "",
+   [
+    "天气",
+    "天地",
+    "天空",
+    "天气儿"
+   ]
+  ],
+  [
+   "Cấu trúc \"太……了\" biểu thị ý nghĩa gì?",
+   "",
+   [
+    "Phủ định hoàn toàn",
+    "Mức độ cao (quá, lắm)",
+    "Nghi vấn",
+    "So sánh hơn"
+   ]
+  ],
+  [
+   "\"Ăn cơm\" trong tiếng Hán là:",
+   "",
+   [
+    "喝水 (hē shuǐ)",
+    "睡觉 (shuìjiào)",
+    "吃饭 (chī fàn)",
+    "说话 (shuō huà)"
+   ]
+  ],
+  [
+   "Điền từ thích hợp: 那个杯子 ______ 块钱。",
+   "",
+   [
+    "怎么 (zěnme)",
+    "多 (duō)",
+    "十 (shí)",
+    "些 (xiē)"
+   ]
+  ],
+  [
+   "Từ nào chỉ phương vị \"Bên trong\"?",
+   "",
+   [
+    "里 (lǐ)",
+    "外 (wài)",
+    "旁 (páng)",
+    "间 (jiān)"
+   ]
+  ],
+  [
+   "Từ nào sau đây mang ý nghĩa là \"Xin chào\"?",
+   "",
+   [
+    "再见 (zàijiàn)",
+    "谢谢 (xièxie)",
+    "你好 (nǐ hǎo)",
+    "对不起 (duìbuqǐ)"
+   ]
+  ],
+  [
+   "Từ \"爸爸\" (bàba) tương ứng với nghĩa nào dưới đây?",
+   "",
+   [
+    "Mẹ",
+    "Bố",
+    "Anh trai",
+    "Em gái"
+   ]
+  ],
+  [
+   "Điền vào chỗ trống thích hợp: 我 _____ 越南人。",
+   "",
+   [
+    "是 (shì)",
+    "有 (yǒu)",
+    "去 (qù)",
+    "在 (zài)"
+   ]
+  ],
+  [
+   "Phiên âm chuẩn xác của chữ Hán \"苹果\" là gì?",
+   "",
+   [
+    "píngguǒ",
+    "pīnggǔ",
+    "bīngguǒ",
+    "píngguō"
+   ]
+  ],
+  [
+   "Điền đại từ thích hợp vào khoảng trống: 你叫 ______ 名字？",
+   "",
+   [
+    "谁 (shéi)",
+    "什么 (shénme)",
+    "哪儿 (nǎr)",
+    "几 (jǐ)"
+   ]
+  ],
+  [
+   "Đại từ nhân xưng ngôi thứ ba số nhiều \"Họ, bọn họ\" trong tiếng Trung là:",
+   "",
+   [
+    "我们 (wǒmen)",
+    "你们 (nǐmen)",
+    "他们 (tāmen)",
+    "咱们 (zánmen)"
+   ]
+  ],
+  [
+   "Từ \"不客气\" (bú kèqi) dùng trong ngữ cảnh nào?",
+   "",
+   [
+    "Khi xin lỗi",
+    "Khi đáp lại lời cảm ơn",
+    "Khi tạm biệt",
+    "Khi chào hỏi"
+   ]
+  ],
+  [
+   "Chữ Hán nào có nghĩa là \"Nước\"?",
+   "",
+   [
+    "火 (huǒ)",
+    "水 (shuǐ)",
+    "山 (shān)",
+    "木 (mù)"
+   ]
+  ],
+  [
+   "Tìm trợ từ kết cấu thích hợp: 这是我 ______ 书。",
+   "",
+   [
+    "的 (de)",
+    "得 (dé)",
+    "地 (de)",
+    "了 (le)"
+   ]
+  ],
+  [
+   "Cách diễn đạt ngày tháng đúng trong tiếng Trung là:",
+   "",
+   [
+    "2026年5月19日",
+    "19日5月2026年",
+    "5月19日2026年",
+    "2026年19日5月"
+   ]
+  ],
+  [
+   "Điền giới từ đúng: 我 ______ 他打电话。",
+   "",
+   [
+    "喂 (wèi)",
+    "给 (gěi)",
+    "在 (zài)",
+    "和 (hé)"
+   ]
+  ],
+  [
+   "\"Học sinh học tập ở trường học.\" dịch sang tiếng Trung là:",
+   "",
+   [
+    "学生在学校学习。",
+    "学生学习在学校。",
+    "学校学生在学习。",
+    "在学校学习学生。"
+   ]
+  ],
+  [
+   "Điền từ chỉ nguyện vọng: \"Tôi muốn mua một ít hoa quả.\" 我 ______ 买一些水果。",
+   "",
+   [
+    "想 (xiǎng)",
+    "很 (hěn)",
+    "太 (tài)",
+    "都 (dōu)"
+   ]
+  ],
+  [
+   "Đâu là cách trả lời đúng cho câu hỏi: \"你家有几口人？\"",
+   "",
+   [
+    "我家有三口人。",
+    "我家有三个学生。",
+    "我家有三岁。",
+    "我家没有。"
+   ]
+  ],
+  [
+   "Phiên âm chuẩn xác của từ \"星期日\" (Chủ nhật) là:",
+   "",
+   [
+    "xīngqīèr",
+    "xīngqīsān",
+    "xīngqīrì",
+    "xīngqīliù"
+   ]
+  ],
+  [
+   "Điền phó từ biểu thị sự tiếp diễn hoặc lặp lại trong tương lai gần: 明天我会 ______ 来。",
+   "",
+   [
+    "再 (zài)",
+    "也 (yě)",
+    "还 (hái)",
+    "就 (jiù)"
+   ]
+  ],
+  [
+   "Từ \"后面\" (hòumiàn) chỉ vị trí nào?",
+   "",
+   [
+    "Phía trước",
+    "Phía sau",
+    "Phía bên trái",
+    "Phía bên phải"
+   ]
+  ],
+  [
+   "Chọn câu thể hiện sự so sánh hoặc tính chất đúng ngữ pháp HSK 1",
+   "",
+   [
+    "她的眼睛很大。 (Tā de yǎnjīng hěn dà.)",
+    "她的眼睛大很。 (Tā de yǎnjīng dà hěn.)",
+    "很她的眼睛大。 (Hěn tā de yǎnjīng dà.)",
+    "她的很眼睛大。 (Tā de hěn yǎnjīng dà.)"
+   ]
+  ],
+  [
+   "Từ \"回来\" (huílái) mang ý nghĩa:",
+   "",
+   [
+    "Đi ra",
+    "Trở về",
+    "Đi vào",
+    "Đi lên"
+   ]
+  ],
+  [
+   "我的箱子___什么都没有。",
+   "Wǒ de xiāngzǐ ___ shénme dōu méiyǒu.",
+   [
+    "的 (de)",
+    "里 (lǐ)",
+    "是 (shì)",
+    "也 (yě)"
+   ]
+  ],
+  [
+   "三____椅子一共多少钱？",
+   "Sān ____ yǐzi yígòng duōshao qián?",
+   [
+    "个 (gè)",
+    "本 (běn)",
+    "把 (bǎ)",
+    "支 (zhī)"
+   ]
+  ],
+  [
+   "中药很____，我不想喝。",
+   "Zhōngyào hěn ____, wǒ bù xiǎng hē.",
+   [
+    "好 (hǎo)",
+    "苦 (kǔ)",
+    "轻 (qīng)",
+    "黑 (hēi)"
+   ]
+  ],
+  [
+   "Chọn đáp án phù hợp: 这本书是我____",
+   "Zhè běn shū shì wǒ ____",
+   [
+    "书 (shū)",
+    "的 (de)",
+    "买 (mǎi)",
+    "朋友 (péngyou)"
+   ]
+  ],
+  [
+   "Chọn đáp án phù hợp: 请____我两斤西瓜",
+   "Qǐng ____ wǒ liǎng jīn xīguā",
+   [
+    "买 (mǎi)",
+    "你 (nǐ)",
+    "卖 (mài)",
+    "给 (gěi)"
+   ]
+  ]
+ ],
+ "reading": [
+  {
+   "id": "exam-read-1",
+   "titleVi": "Đoạn 1",
+   "hanzi": "我叫王大文，今年二十八岁。我是一个工人，我在北京工作。我早上七点起床，七点半吃早饭，八点去上班。我坐车去上班，路上要半个小时。中午十二点我在饭店吃午饭。下午五点半下班。晚上我喜欢在家看电视，有时候和朋友一起去打球。星期六和星期天我不上班，我常常去商店买东西，也去看爸爸妈妈。",
+   "pinyin": "Wǒ jiào Wáng Dàwén, jīnnián èrshíbā suì. Wǒ shì yí gè gōngrén, wǒ zài Běijīng gōngzuò. Wǒ zǎoshang qī diǎn qǐchuáng, qī diǎn bàn chī zǎofàn, bā diǎn qù shàngbān. Wǒ zuò chē qù shàngbān, lù shàng yào bàn gè xiǎoshí. Zhōngwǔ shí'èr diǎn wǒ zài fàndiàn chī wǔfàn. Xiàwǔ wǔ diǎn bàn xiàbān. Wǎnshang wǒ xǐhuan zài jiā kàn diànshì, yǒu shíhou hé péngyou yìqǐ qù dǎqiú. Xīngqīliù hé xīngqītiān wǒ bù shàngbān, wǒ chángcháng qù shāngdiàn mǎi dōngxi, yě qù kàn bàba māma.",
+   "questions": [
+    {
+     "n": 91,
+     "type": "tf",
+     "prompt": "王大文是老师。",
+     "pinyin": "Wáng Dàwén shì lǎoshī.",
+     "answer": "false"
+    },
+    {
+     "n": 92,
+     "type": "tf",
+     "prompt": "他早上八点去上班。",
+     "pinyin": "Tā zǎoshang bā diǎn qù shàngbān.",
+     "answer": "true"
+    },
+    {
+     "n": 93,
+     "type": "mcq",
+     "prompt": "他中午在哪儿吃饭？",
+     "pinyin": "Tā zhōngwǔ zài nǎr chīfàn?",
+     "options": [
+      "学校 (xuéxiào)",
+      "家里 (jiālǐ)",
+      "饭店 (fàndiàn)"
+     ],
+     "answer": 2
+    },
+    {
+     "n": 94,
+     "type": "mcq",
+     "prompt": "晚上他喜欢做什么？",
+     "pinyin": "Wǎnshang tā xǐhuan zuò shénme?",
+     "options": [
+      "打电话 (dǎ diànhuà)",
+      "看电视 (kàn diànshì)",
+      "看书 (kàn shū)"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 95,
+     "type": "mcq",
+     "prompt": "星期六他常常去哪儿？",
+     "pinyin": "Xīngqīliù tā chángcháng qù nǎr?",
+     "options": [
+      "学校 (xuéxiào)",
+      "医院 (yīyuàn)",
+      "商店 (shāngdiàn)"
+     ],
+     "answer": 2
+    }
+   ]
+  },
+  {
+   "id": "exam-read-2",
+   "titleVi": "Đoạn 2",
+   "hanzi": "今天是星期五，是我的生日。早上妈妈给我做了很多好吃的菜。中午，我的同学小李送我一本书，书很好看。下午我没有课，我和朋友们一起去看电影。电影院里人很多。晚上，爸爸回来了，他给我买了一个新手机。今天我非常高兴！",
+   "pinyin": "Jīntiān shì xīngqīwǔ, shì wǒ de shēngrì. Zǎoshang māma gěi wǒ zuò le hěn duō hǎochī de cài. Zhōngwǔ, wǒ de tóngxué Xiǎo Lǐ sòng wǒ yì běn shū, shū hěn hǎokàn. Xiàwǔ wǒ méiyǒu kè, wǒ hé péngyoumen yìqǐ qù kàn diànyǐng. Diànyǐngyuàn lǐ rén hěn duō. Wǎnshang, bàba huílai le, tā gěi wǒ mǎi le yí gè xīn shǒujī. Jīntiān wǒ fēicháng gāoxìng!",
+   "questions": [
+    {
+     "n": 96,
+     "type": "tf",
+     "prompt": "今天是星期六。",
+     "pinyin": "Jīntiān shì xīngqīliù.",
+     "answer": "false"
+    },
+    {
+     "n": 97,
+     "type": "tf",
+     "prompt": "小李送“我”一本书。",
+     "pinyin": "Xiǎo Lǐ sòng “wǒ” yì běn shū.",
+     "answer": "true"
+    },
+    {
+     "n": 98,
+     "type": "mcq",
+     "prompt": "下午“我”和朋友去做什么了？",
+     "pinyin": "Xiàwǔ “wǒ” hé péngyou qù zuò shénme le?",
+     "options": [
+      "看电影 (kàn diànyǐng)",
+      "打球 (dǎqiú)",
+      "买东西 (mǎi dōngxi)"
+     ],
+     "answer": 0
+    },
+    {
+     "n": 99,
+     "type": "mcq",
+     "prompt": "爸爸给“我”买了什么？",
+     "pinyin": "Bàba gěi “wǒ” mǎi le shénme?",
+     "options": [
+      "书 (shū)",
+      "手机 (shǒujī)",
+      "衣服 (yīfu)"
+     ],
+     "answer": 1
+    },
+    {
+     "n": 100,
+     "type": "mcq",
+     "prompt": "今天“我”怎么样？",
+     "pinyin": "Jīntiān “wǒ” zěnmeyàng?",
+     "options": [
+      "生病了 (shēngbìng le)",
+      "很累 (hěn lèi)",
+      "很高兴 (hěn gāoxìng)"
+     ],
+     "answer": 2
+    }
+   ]
+  }
+ ],
+ "ordering_tokens": {
+  "55": [
+   "是",
+   "我",
+   "学生"
+  ],
+  "56": [
+   "吃",
+   "他",
+   "苹果"
+  ],
+  "57": [
+   "去",
+   "我",
+   "今天",
+   "上班"
+  ],
+  "58": [
+   "来",
+   "他",
+   "星期五",
+   "中国"
+  ],
+  "59": [
+   "在",
+   "我",
+   "家",
+   "学习",
+   "汉语"
+  ],
+  "60": [
+   "在",
+   "他",
+   "银行",
+   "工作"
+  ],
+  "61": [
+   "这个",
+   "苹果",
+   "很",
+   "好吃"
+  ],
+  "62": [
+   "都",
+   "我们",
+   "是",
+   "老师"
+  ],
+  "63": [
+   "这",
+   "是",
+   "我的",
+   "书"
+  ],
+  "64": [
+   "那",
+   "是",
+   "我们的",
+   "老师"
+  ],
+  "65": [
+   "有",
+   "我",
+   "三本",
+   "书"
+  ],
+  "66": [
+   "是",
+   "那",
+   "五个",
+   "学生"
+  ],
+  "67": [
+   "吃饭",
+   "我",
+   "了"
+  ]
+ },
+ "_orderingNote": "Tokens read from the exam's layout text (hanzi + pinyin tokens per question), grouped as printed."
+}
