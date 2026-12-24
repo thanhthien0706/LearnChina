@@ -142,8 +142,11 @@ export function generateSchedule(
   return sessions;
 }
 
+/** Thời lượng cố định của mỗi “Ngày” học trong khóa (phút). */
+export const PLAN_MINUTES = 45;
+
 export function defaultSettings(level: string, today: string): StudyPlanSettings {
-  return { targetLevel: level, minutesPerDay: 30, daysPerWeek: 5, startDate: today, completedLessons: [], weakSkills: [] };
+  return { targetLevel: level, minutesPerDay: PLAN_MINUTES, daysPerWeek: 5, startDate: today, completedLessons: [], weakSkills: [] };
 }
 
 /** Việc hôm nay: phiên chưa hoàn thành đã đến hạn (hoặc phiên kế tiếp), vừa ngân sách phút/ngày. */

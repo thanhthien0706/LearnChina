@@ -5,6 +5,7 @@ import type { HskLevelData, TabId } from "@/types/hsk";
 import type { Progress } from "@/lib/progress";
 import {
   PHASES,
+  PLAN_MINUTES,
   SKILLS,
   defaultSettings,
   dueCards,
@@ -37,8 +38,8 @@ const GRADES: { g: Grade; label: string; cls: string }[] = [
 
 export function StudyPlanPanel({ data, progress, onSavePlan, onGrade, onOpenLesson }: Props) {
   const [today] = useState(() => toDateStr(new Date()));
-  const settings = progress.studyPlan ?? defaultSettings(data.level, today);
-  const [draft, setDraft] = useState<{ minutes: number }>({ minutes: settings.minutesPerDay });
+  const saved = progress.studyPlan;
+  const settings = useMemo(() => ({ ...(saved ?? defaultSettings(data.level, today)), minutesPerDay: PLAN_MINUTES }), [saved, data.level, today]);
   const [revealed, setRevealed] = useState(false);
 
   const lessonById = useMemo(() => new Map(data.lessons.map((l) => [l.id, l])), [data]);
@@ -78,9 +79,6 @@ export function StudyPlanPanel({ data, progress, onSavePlan, onGrade, onOpenLess
   const allLessons = new Set(schedule.map((x) => x.lessonId));
   const overall = allLessons.size ? Math.round((Array.from(allLessons).filter((id) => completed.includes(id)).length / allLessons.size) * 100) : 0;
 
-  function regenerate() {
-    onSavePlan({ ...settings, minutesPerDay: draft.minutes, weakSkills: weak });
-  }
   function toggleDone(lessonId: string) {
     const next = completed.includes(lessonId) ? completed.filter((x) => x !== lessonId) : [...completed, lessonId];
     onSavePlan({ ...settings, completedLessons: next, weakSkills: weak });
@@ -122,33 +120,10 @@ export function StudyPlanPanel({ data, progress, onSavePlan, onGrade, onOpenLess
       </section>
 
       <section className="rounded-xl border border-stone-200 bg-white p-4" aria-label="Thiết lập lộ trình">
-        <h2 className="mb-3 text-lg font-semibold">Lộ trình {data.title}</h2>
-        <form
-          className="flex flex-wrap items-end gap-4"
-          onSubmit={(e) => {
-            e.preventDefault();
-            regenerate();
-          }}
-        >
-          <label className="text-sm">
-            <span className="block text-stone-500">Thời lượng mỗi “Ngày” học</span>
-            <select value={draft.minutes} onChange={(e) => setDraft({ ...draft, minutes: Number(e.target.value) })} className="rounded-lg border border-stone-300 bg-white px-2 py-1.5">
-              {[15, 20, 30, 45, 60, 90].map((m) => (
-                <option key={m} value={m}>
-                  {m} phút
-                </option>
-              ))}
-            </select>
-          </label>
-          <button type="submit" className="rounded-lg bg-red-700 px-4 py-2 text-white hover:bg-red-800">
-            {progress.studyPlan ? "Tạo lại plan" : "Tạo plan"}
-          </button>
-        </form>
-        <p className="mt-3 text-sm text-stone-600">
-          Khóa học gồm {courseDays.length} ngày ({schedule.length} phiên học), mỗi ngày ~{settings.minutesPerDay} phút. Bạn tự chọn học lúc nào.
-          {!progress.studyPlan && " · (đang dùng cài đặt mặc định — bấm “Tạo plan” để lưu)"}
+        <h2 className="mb-2 text-lg font-semibold">Lộ trình {data.title}</h2>
+        <p className="text-sm text-stone-600">
+          Khóa học gồm {courseDays.length} ngày ({schedule.length} phiên học), mỗi ngày ~{PLAN_MINUTES} phút. Bạn tự chọn học lúc nào.
         </p>
-        <p className="mt-1 text-xs text-stone-400">“Tạo lại plan” giữ nguyên các bài đã đánh dấu hoàn thành và thẻ SRS.</p>
       </section>
 
       <section className="rounded-xl border border-stone-200 bg-white p-4" aria-label="Việc cần làm tiếp theo">

@@ -15,5 +15,5 @@ npm run extract:hsk1  # (tùy chọn) trích lại PDF -> src/data/hsk1.json (c�
 - Cần đối chiếu với PDF: xem `REVIEW_CHECKLIST.md`.
 
 ## Study Plan & SRS
-Khóa học là **một** thanh bên theo ngày: “Tổng quan & Plan” (Study Plan: Today Queue, tiến độ theo kỹ năng, 4 phase, nút “Tạo lại plan”, ôn thẻ SRS) và **Ngày 1, Ngày 2…** (nhóm theo phase). Mỗi ngày gồm các bài của plan, 5 tab kỹ năng và nút “Đánh dấu hoàn thành”.
+Khóa học là **một** thanh bên theo ngày: “Tổng quan & Plan” (Study Plan: Today Queue, tiến độ theo kỹ năng, 4 phase, ôn thẻ SRS; plan có sẵn, cố định 45 phút mỗi ngày học, không cần tạo) và **Ngày 1, Ngày 2…** (nhóm theo phase). Mỗi ngày gồm các bài của plan, 5 tab kỹ năng và nút “Đánh dấu hoàn thành”.
 Logic ở `src/lib/study-plan.ts`; dữ liệu lưu trong `hsk_progress:<level>` (`srs`, `studyPlan`, `skillSeen`).

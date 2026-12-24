@@ -3,7 +3,7 @@
 import { useMemo, useState, useSyncExternalStore } from "react";
 import type { HskLevelData, LevelInfo, TabId } from "@/types/hsk";
 import { useProgress } from "@/lib/progress";
-import { defaultSettings, generateSchedule, toDateStr, type Skill } from "@/lib/study-plan";
+import { PLAN_MINUTES, defaultSettings, generateSchedule, toDateStr, type Skill } from "@/lib/study-plan";
 import { LevelSwitcher } from "@/components/LevelSwitcher";
 import { CourseSidebar, type CourseDay } from "@/components/CourseSidebar";
 import { ToggleBar } from "@/components/ToggleBar";
@@ -41,7 +41,8 @@ function Course({ data, levels }: { data: HskLevelData; levels: LevelInfo[] }) {
   const [pickedTab, setPickedTab] = useState<TabId | null>(null);
   const [menuOpen, setMenuOpen] = useState(false);
 
-  const settings = progress.studyPlan ?? defaultSettings(data.level, today);
+  const saved = progress.studyPlan;
+  const settings = useMemo(() => ({ ...(saved ?? defaultSettings(data.level, today)), minutesPerDay: PLAN_MINUTES }), [saved, data.level, today]);
   const lessonMap = useMemo(() => new Map(data.lessons.map((l) => [l.id, l])), [data]);
   const schedule = useMemo(() => generateSchedule(data, settings), [data, settings]);
   const days: CourseDay[] = useMemo(() => {
@@ -61,7 +62,7 @@ function Course({ data, levels }: { data: HskLevelData; levels: LevelInfo[] }) {
   const overallPct = lessonIdsAll.length ? Math.round((lessonIdsAll.filter((id) => completed.includes(id)).length / lessonIdsAll.length) * 100) : 0;
 
   // mặc định: lần đầu vào → Tổng quan để đặt plan; đã có plan → ngày hiện tại
-  const dayIndex = Math.min(pickedDay ?? (progress.studyPlan ? currentDay : -1), days.length - 1);
+  const dayIndex = Math.min(pickedDay ?? currentDay, days.length - 1);
   const day = dayIndex >= 0 ? days[dayIndex] : undefined;
   const dayLessonIds = day ? Array.from(new Set(day.sessions.map((s) => s.lessonId))) : [];
   const lessonId = pickedLesson && dayLessonIds.includes(pickedLesson) ? pickedLesson : dayLessonIds[0];
